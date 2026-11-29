@@ -75,21 +75,6 @@ LOCATION:Rabat\, Morocco
 URL:https://www.eventseye.com/fairs/f-cimqusef-7080-1.html
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:ACCESS MASTERS - HO CHI MINH — Ho Chi Minh\, Vietnam
-DTSTART;VALUE=DATE:20261029
-DTEND;VALUE=DATE:20261030
-UID:f-access-masters-ho-chi-minh-34798-1@eventseye.impio-vault
-DESCRIPTION:Access Masters events introduce you to admissions representativ
- es of top Masters programmes from around the world. Find out more about gr
- aduate studies in Business\, Management\, Marketing\, Finance... during pe
- rsonalised meetings and small group talks\\nVenue: Lotte Hotel\, Saigon\\n
- Frequency: unknown\\nSource: https://www.eventseye.com/fairs/f-access-mast
- ers-ho-chi-minh-34798-1.html
-LOCATION:Ho Chi Minh\, Vietnam
-URL:https://www.eventseye.com/fairs/f-access-masters-ho-chi-minh-34798-1.ht
- ml
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:ACCESS MASTERS - BANGKOK — Bangkok\, Thailand
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20261102
@@ -98,8 +83,8 @@ DESCRIPTION:Access Masters events introduce you to admissions representativ
  es of top Masters programmes from around the world. Find out more about gr
  aduate studies in Business\, Management\, Marketing\, Finance... during pe
  rsonalised meetings and small group talks\\nVenue: Carlton Hotel Bangkok S
- ukhumvit\\nFrequency: unknown\\nSource: https://www.eventseye.com/fairs/f-
- access-masters-bangkok-34799-1.html
+ ukhumvit\\nFrequency: twice a year\\nSource: https://www.eventseye.com/fai
+ rs/f-access-masters-bangkok-34799-1.html
 LOCATION:Bangkok\, Thailand
 URL:https://www.eventseye.com/fairs/f-access-masters-bangkok-34799-1.html
 END:VEVENT
@@ -245,8 +230,8 @@ DESCRIPTION:Access Masters events introduce you to admissions representativ
  es of top Masters programmes from around the world. Find out more about gr
  aduate studies in Business\, Management\, Marketing\, Finance... during pe
  rsonalised meetings and small group talks\\nVenue: The Ritz-Carlton\, Kual
- a Lumpur\\nFrequency: unknown\\nSource: https://www.eventseye.com/fairs/f-
- access-masters-kuala-lumpur-34800-1.html
+ a Lumpur\\nFrequency: twice a year\\nSource: https://www.eventseye.com/fai
+ rs/f-access-masters-kuala-lumpur-34800-1.html
 LOCATION:Kuala Lumpur\, Malaysia
 URL:https://www.eventseye.com/fairs/f-access-masters-kuala-lumpur-34800-1.h
  tml
@@ -2748,6 +2733,20 @@ DESCRIPTION:Education & Career Fair. ECF's mission is to provide high schoo
 LOCATION:Abbotsford\, BC\, Canada
 URL:https://www.eventseye.com/fairs/f-education-career-fairs-abbotsford-301
  41-1.html
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:ACCESS MASTERS - BELGRADE — Belgrade\, Serbia
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+UID:f-access-masters-belgrade-34830-1@eventseye.impio-vault
+DESCRIPTION:Access Masters events introduce you to admissions representativ
+ es of top Masters programmes from around the world. Find out more about gr
+ aduate studies in Business\, Management\, Marketing\, Finance... during pe
+ rsonalised meetings and small group talks\\nVenue: Zijin Hotel Belgrade\\n
+ Frequency: once a year\\nSource: https://www.eventseye.com/fairs/f-access-
+ masters-belgrade-34830-1.html
+LOCATION:Belgrade\, Serbia
+URL:https://www.eventseye.com/fairs/f-access-masters-belgrade-34830-1.html
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:LIFE SCIENCES WORKPLACE - LONDON — London\, UK - United Kingdom
@@ -5683,6 +5682,20 @@ LOCATION:Namur\, Belgium
 URL:https://www.eventseye.com/fairs/f-sett-namur-31857-1.html
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:ACCESS MASTERS - MEXICO — Mexico City\, Mexico
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+UID:f-access-masters-mexico-30936-1@eventseye.impio-vault
+DESCRIPTION:Access Masters events introduce you to admissions representativ
+ es of top Masters programmes from around the world. Find out more about gr
+ aduate studies in Business\, Management\, Marketing\, Finance... during pe
+ rsonalised meetings and small group talks\\nVenue: W Mexico City Hotel\\nF
+ requency: twice a year\\nSource: https://www.eventseye.com/fairs/f-access-
+ masters-mexico-30936-1.html
+LOCATION:Mexico City\, Mexico
+URL:https://www.eventseye.com/fairs/f-access-masters-mexico-30936-1.html
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:EINSTIEG HAMBURG — Hamburg\, Germany
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270221
@@ -5767,6 +5780,20 @@ DESCRIPTION:IPEC brings together independent meeting planners and industry
 LOCATION:Tampa\, FL\, USA
 URL:https://www.eventseye.com/fairs/f-independent-planner-education-confere
  nce-34762-1.html
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:ACCESS MASTERS - BOGOTA — Bogotá\, Colombia
+DTSTART;VALUE=DATE:20270222
+DTEND;VALUE=DATE:20270223
+UID:f-access-masters-bogota-30937-1@eventseye.impio-vault
+DESCRIPTION:Access Masters events introduce you to admissions representativ
+ es of top Masters programmes from around the world. Find out more about gr
+ aduate studies in Business\, Management\, Marketing\, Finance... during pe
+ rsonalised meetings and small group talks\\nVenue: JW Marriott Hotel\, Bog
+ ota\\nFrequency: twice a year\\nSource: https://www.eventseye.com/fairs/f-
+ access-masters-bogota-30937-1.html
+LOCATION:Bogotá\, Colombia
+URL:https://www.eventseye.com/fairs/f-access-masters-bogota-30937-1.html
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:DIDACTA — Hannover\, Germany
@@ -5897,6 +5924,20 @@ DESCRIPTION:Apprenticeship & part-time training expo. The Sup’Alternance
 LOCATION:Toulouse\, France
 URL:https://www.eventseye.com/fairs/f-salon-studyrama-sup-alternance-de-tou
  louse-30424-1.html
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:ACCESS MASTERS - SAO PAULO — São Paulo\, Brazil
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+UID:f-access-masters-sao-paulo-30940-1@eventseye.impio-vault
+DESCRIPTION:Access Masters events introduce you to admissions representativ
+ es of top Masters programmes from around the world. Find out more about gr
+ aduate studies in Business\, Management\, Marketing\, Finance... during pe
+ rsonalised meetings and small group talks\\nVenue: Renaissance São Paulo 
+ Hotel\\nFrequency: twice a year\\nSource: https://www.eventseye.com/fairs/
+ f-access-masters-sao-paulo-30940-1.html
+LOCATION:São Paulo\, Brazil
+URL:https://www.eventseye.com/fairs/f-access-masters-sao-paulo-30940-1.html
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:ACCESS MBA - GENEVA — Geneve\, Switzerland
@@ -6447,6 +6488,19 @@ LOCATION:Brussels\, Belgium
 URL:https://www.eventseye.com/fairs/f-access-masters-brussels-30928-1.html
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:ACCESS MBA - BRUSSELS — Brussels\, Belgium
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270317
+UID:f-access-mba-brussels-12152-1@eventseye.impio-vault
+DESCRIPTION:ACCESS MBA is a communication campaign specifically designed to
+  better inform prospective students of existing MBA opportunities. ACCESS 
+ MBA is a series of events organised around the world\\nVenue: Hilton Bruss
+ els Grand Place\\nFrequency: once a year\\nSource: https://www.eventseye.c
+ om/fairs/f-access-mba-brussels-12152-1.html
+LOCATION:Brussels\, Belgium
+URL:https://www.eventseye.com/fairs/f-access-mba-brussels-12152-1.html
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:TOP DRH - MARSEILLE — Marseille\, France
 DTSTART;VALUE=DATE:20270316
 DTEND;VALUE=DATE:20270318
@@ -6701,6 +6755,19 @@ LOCATION:Amsterdam\, Netherlands
 URL:https://www.eventseye.com/fairs/f-access-masters-amsterdam-34813-1.html
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:ACCESS MBA - AMSTERDAM — Amsterdam\, Netherlands
+DTSTART;VALUE=DATE:20270323
+DTEND;VALUE=DATE:20270324
+UID:f-access-mba-amsterdam-22848-1@eventseye.impio-vault
+DESCRIPTION:ACCESS MBA is a communication campaign specifically designed to
+  better inform prospective students of existing MBA opportunities. ACCESS 
+ MBA is a series of events organized around the world\\nFrequency: once a y
+ ear\\nSource: https://www.eventseye.com/fairs/f-access-mba-amsterdam-22848
+ -1.html
+LOCATION:Amsterdam\, Netherlands
+URL:https://www.eventseye.com/fairs/f-access-mba-amsterdam-22848-1.html
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:INTERNATIONAL UNIVERSITY FAIR OF GREECE - HERAKLION — Heraklion\,
   Greece
 DTSTART;VALUE=DATE:20270323
@@ -6897,6 +6964,21 @@ DESCRIPTION:Bologna Children’s Book Fair (BCBF) is one of the world’s l
 LOCATION:Bologna\, Italy
 URL:https://www.eventseye.com/fairs/f-fiera-del-libro-per-ragazzi-bologna-c
  hildren-s-book-fair-3749-1.html
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:ACCESS MASTERS - HO CHI MINH — Ho Chi Minh\, Vietnam
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270407
+UID:f-access-masters-ho-chi-minh-34798-1@eventseye.impio-vault
+DESCRIPTION:Access Masters events introduce you to admissions representativ
+ es of top Masters programmes from around the world. Find out more about gr
+ aduate studies in Business\, Management\, Marketing\, Finance... during pe
+ rsonalised meetings and small group talks\\nVenue: Lotte Hotel\, Saigon\\n
+ Frequency: twice a year\\nSource: https://www.eventseye.com/fairs/f-access
+ -masters-ho-chi-minh-34798-1.html
+LOCATION:Ho Chi Minh\, Vietnam
+URL:https://www.eventseye.com/fairs/f-access-masters-ho-chi-minh-34798-1.ht
+ ml
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:ACCESS MBA - HO CHI MINH — Ho Chi Minh\, Vietnam
@@ -8207,6 +8289,18 @@ DESCRIPTION:Didacta is the leading trade fair and continuing education even
  acta-koln-291-1.html
 LOCATION:Cologne\, Germany
 URL:https://www.eventseye.com/fairs/f-didacta-koln-291-1.html
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:DEMPFOREST — Bertrix\, Belgium
+DTSTART;VALUE=DATE:20280801
+DTEND;VALUE=DATE:20280803
+UID:f-dempforest-22535-1@eventseye.impio-vault
+DESCRIPTION:The great forestry demonstration event in Western Europe. The s
+ ite of approximately 120 ha is exceptional for on-site activities and demo
+ nstrations in real conditions\\nFrequency: every 2 years\\nSource: https:/
+ /www.eventseye.com/fairs/f-dempforest-22535-1.html
+LOCATION:Bertrix\, Belgium
+URL:https://www.eventseye.com/fairs/f-dempforest-22535-1.html
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:FINNBUILD — Helsinki\, Finland

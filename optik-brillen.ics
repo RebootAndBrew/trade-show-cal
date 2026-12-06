@@ -6,21 +6,6 @@ X-WR-CALNAME:Optik - Brillen
 X-WR-CALDESC:Trade shows: Optik - Brillen — sourced from EventsEye.com
 X-WR-TIMEZONE:UTC
 BEGIN:VEVENT
-SUMMARY:HONG KONG INTERNATIONAL OPTICAL FAIR — Hong Kong\, Hong Kong
-DTSTART;VALUE=DATE:20261104
-DTEND;VALUE=DATE:20261107
-UID:f-hong-kong-international-optical-fair-1229-1@eventseye.impio-vault
-DESCRIPTION:Framing the optical industry with a vision of quality\, the HKT
- DC Hong Kong International Optical Fair showcases the latest products that
-  represent the pinnacle of craftsmanship\, innovation and trend-setting cr
- eativity\\nVenue: Hong Kong Convention & Exhibition Centre\\nFrequency: on
- ce a year\\nSource: https://www.eventseye.com/fairs/f-hong-kong-internatio
- nal-optical-fair-1229-1.html
-LOCATION:Hong Kong\, Hong Kong
-URL:https://www.eventseye.com/fairs/f-hong-kong-international-optical-fair-
- 1229-1.html
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:SPIE ASIA-PACIFIC REMOTE SENSING — Yokohama\, Japan
 DTSTART;VALUE=DATE:20261109
 DTEND;VALUE=DATE:20261113
@@ -33,60 +18,6 @@ DESCRIPTION:Asia-Pacific Remote Sensing Symposium. Agency\, industry\, and
 LOCATION:Yokohama\, Japan
 URL:https://www.eventseye.com/fairs/f-spie-asia-pacific-remote-sensing-1202
  4-1.html
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:SJAJ — Novi Sad\, Serbia
-DTSTART;VALUE=DATE:20261113
-DTEND;VALUE=DATE:20261116
-UID:f-sjaj-15001-1@eventseye.impio-vault
-DESCRIPTION:International Exhibition of Jewelry\, Watches and Optics. It of
- fers a unique opportunity to present new technologies in the processing of
-  precious metals\, collections of precious and semi-precious stones\, jewe
- lry\, and watchmaking\\nVenue: Novi Sad Fairground\\nFrequency: once a yea
- r\\nSource: https://www.eventseye.com/fairs/f-sjaj-15001-1.html
-LOCATION:Novi Sad\, Serbia
-URL:https://www.eventseye.com/fairs/f-sjaj-15001-1.html
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:SILMO ISTANBUL — Istanbul\, Turkey
-DTSTART;VALUE=DATE:20261118
-DTEND;VALUE=DATE:20261122
-UID:f-silmo-istanbul-22033-1@eventseye.impio-vault
-DESCRIPTION:SILMO ISTANBUL exhibits collections of more than 400 local and 
- foreign eyewear brands\, optical glasses\, contact lenses\, care equipment
- \, sunglasses\, optimetric devices\, ophthalmology...\\nVenue: Istanbul Ex
- po Center / Istanbul Fuar Merkezi / CNR Expo\\nFrequency: once a year\\nSo
- urce: https://www.eventseye.com/fairs/f-silmo-istanbul-22033-1.html
-LOCATION:Istanbul\, Turkey
-URL:https://www.eventseye.com/fairs/f-silmo-istanbul-22033-1.html
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:KIOF - KOREA INTERNATIONAL OPTICS FAIR — Seoul\, Korea South
-DTSTART;VALUE=DATE:20261125
-DTEND;VALUE=DATE:20261128
-UID:f-kiof-korea-international-optics-fair-34683-1@eventseye.impio-vault
-DESCRIPTION:KIOF is a leading global business platform in Korea bringing to
- gether domestic and international buyers\, manufacturers\, and industry pr
- ofessionals in the optics and eyewear sector\\nVenue: COEX Exhibition Cent
- er\\nFrequency: once a year\\nSource: https://www.eventseye.com/fairs/f-ki
- of-korea-international-optics-fair-34683-1.html
-LOCATION:Seoul\, Korea South
-URL:https://www.eventseye.com/fairs/f-kiof-korea-international-optics-fair-
- 34683-1.html
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:VIETMEDICARE EXPO — Ho Chi Minh\, Vietnam
-DTSTART;VALUE=DATE:20261125
-DTEND;VALUE=DATE:20261128
-UID:f-vietmedicare-expo-33531-1@eventseye.impio-vault
-DESCRIPTION:Vietnam's International Expo on Pharmaceutical\, Medical Device
- s and Healthcare. Showcasing a wide range of medical products & services: 
- medical\, hospital & clinic equipment\, pharmaceuticals\, dentistry\, opht
- halmology\, medical tourism\, analytical/testing...\\nVenue: Saigon Exhibi
- tion & Convention Center - SECC\\nFrequency: once a year\\nSource: https:/
- /www.eventseye.com/fairs/f-vietmedicare-expo-33531-1.html
-LOCATION:Ho Chi Minh\, Vietnam
-URL:https://www.eventseye.com/fairs/f-vietmedicare-expo-33531-1.html
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:INTERNATIONAL CONFERENCE ON OPTICAL FIBRE SENSORS — Raleigh\, NC\
@@ -486,6 +417,20 @@ LOCATION:Osaka\, Japan
 URL:https://www.eventseye.com/fairs/f-photonix-osaka-27803-1.html
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:PHOTONICS NORTH — Ottawa\, ON\, Canada
+DTSTART;VALUE=DATE:20270608
+DTEND;VALUE=DATE:20270612
+UID:f-photonics-north-6111-1@eventseye.impio-vault
+DESCRIPTION:Commercial Exhibition on Optics\, Lasers\, Biomedical Optics\, 
+ Opto-electronic Components\, and Imaging Technologies. Photonics North is 
+ unique opportunity to show off your products and technology to an internat
+ ional audience of potential customers\\nVenue: Ernst & Young Centre\\nFreq
+ uency: once a year\\nSource: https://www.eventseye.com/fairs/f-photonics-n
+ orth-6111-1.html
+LOCATION:Ottawa\, ON\, Canada
+URL:https://www.eventseye.com/fairs/f-photonics-north-6111-1.html
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:ICOVS - INTERNATIONAL CONFERENCE ON OPHTHALMOLOGY & VISION SCIENCE 
  — Berlin\, Germany
 DTSTART;VALUE=DATE:20270617
@@ -525,6 +470,21 @@ DESCRIPTION:VIETNAM OPTICA EXPO is the complete event for ophthalmic profes
  -vietnam-optica-20616-1.html
 LOCATION:Ho Chi Minh\, Vietnam
 URL:https://www.eventseye.com/fairs/f-vietnam-optica-20616-1.html
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:FESTIVAL D'ASTRONOMIE DE FLEURANCE — Fleurance\, France
+DTSTART;VALUE=DATE:20270806
+DTEND;VALUE=DATE:20270814
+UID:f-festival-d-astronomie-de-fleurance-29692-1@eventseye.impio-vault
+DESCRIPTION:One of the great European astronomy festivals. The Fleurance As
+ tronomy Festival offers everyone\, neophytes or amateurs\, the opportunity
+  to approach the sciences of the Universe\, alongside renowned scientists 
+ in a spirit of encounter\, sharing and exchange\\nFrequency: once a year\\
+ nSource: https://www.eventseye.com/fairs/f-festival-d-astronomie-de-fleura
+ nce-29692-1.html
+LOCATION:Fleurance\, France
+URL:https://www.eventseye.com/fairs/f-festival-d-astronomie-de-fleurance-29
+ 692-1.html
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:PHIL MEDICAL EXPO — Manila\, Philippines
@@ -628,6 +588,19 @@ LOCATION:Tashkent\, Uzbekistan
 URL:https://www.eventseye.com/fairs/f-uzmedexpo-13795-1.html
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:MOLDMEDIZIN & MOLDDENT — Chisinau\, Moldova
+DTSTART;VALUE=DATE:20270923
+DTEND;VALUE=DATE:20270926
+UID:f-moldmedizin-molddent-8299-1@eventseye.impio-vault
+DESCRIPTION:Medical technology for diagnostics and therapy. Laboratory devi
+ ces and equipment. Pharmaceutical products. Optical devices and equipment.
+  Dental instruments\, surgery equipment and materials\\nVenue: I.E.C. Mold
+ expo\\nFrequency: once a year\\nSource: https://www.eventseye.com/fairs/f-
+ moldmedizin-molddent-8299-1.html
+LOCATION:Chisinau\, Moldova
+URL:https://www.eventseye.com/fairs/f-moldmedizin-molddent-8299-1.html
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:SILMO — Paris\, France
 DTSTART;VALUE=DATE:20270924
 DTEND;VALUE=DATE:20270928
@@ -693,6 +666,20 @@ DESCRIPTION:America's Premier Event for Optical Fabrication. Optifab\, a un
  com/fairs/f-spie-optifab-12020-1.html
 LOCATION:Rochester\, NY\, USA
 URL:https://www.eventseye.com/fairs/f-spie-optifab-12020-1.html
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:PHOTONIX TOKYO — Chiba\, Japan
+DTSTART;VALUE=DATE:20271027
+DTEND;VALUE=DATE:20271030
+UID:f-photonix-tokyo-17030-1@eventseye.impio-vault
+DESCRIPTION:The world’s leading comprehensive exhibitions of high-perform
+ ance materials\, laser technology\, and electronic displays.​ Attendees 
+ Gain insights into the future of materials technology\, photonics\, and di
+ splays\\nVenue: Makuhari Messe - Nippon Convention Center\\nFrequency: onc
+ e a year\\nSource: https://www.eventseye.com/fairs/f-photonix-tokyo-17030-
+ 1.html
+LOCATION:Chiba\, Japan
+URL:https://www.eventseye.com/fairs/f-photonix-tokyo-17030-1.html
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:MEDIPHARM - MEDIDENT — Belgrade\, Serbia

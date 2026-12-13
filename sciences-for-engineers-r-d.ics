@@ -240,21 +240,6 @@ URL:https://www.eventseye.com/fairs/f-microgrid-global-innovation-forum-nor
  th-america-29568-1.html
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:PROPULSION & FUTURE FUELS CONFERENCE — Hamburg\, Germany
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261204
-UID:f-propulsion-future-fuels-conference-17702-1@eventseye.impio-vault
-DESCRIPTION:The longest-running technical conference in the maritime sector
- \, providing senior executives with a meeting place to learn\, discuss\, a
- nd share knowledge of the latest developments in efficient propulsion tech
- nology and low flashpoint\, low carbon fuels\\nVenue: Empire Riverside Hot
- el\, Hamburg\\nFrequency: once a year\\nSource: https://www.eventseye.com/
- fairs/f-propulsion-future-fuels-conference-17702-1.html
-LOCATION:Hamburg\, Germany
-URL:https://www.eventseye.com/fairs/f-propulsion-future-fuels-conference-17
- 702-1.html
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:SIGGRAPH ASIA — Kuala Lumpur\, Malaysia
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261205
@@ -305,6 +290,21 @@ DESCRIPTION:International Trade Show for the ICT Industry. GITEX GLOBAL is
   https://www.eventseye.com/fairs/f-gitex-global-14354-1.html
 LOCATION:Dubai\, UAE - United Arab Emirates
 URL:https://www.eventseye.com/fairs/f-gitex-global-14354-1.html
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:PROPULSION & FUTURE FUELS CONFERENCE — Hamburg\, Germany
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261211
+UID:f-propulsion-future-fuels-conference-17702-1@eventseye.impio-vault
+DESCRIPTION:The longest-running technical conference in the maritime sector
+ \, providing senior executives with a meeting place to learn\, discuss\, a
+ nd share knowledge of the latest developments in efficient propulsion tech
+ nology and low flashpoint\, low carbon fuels\\nVenue: Empire Riverside Hot
+ el\, Hamburg\\nFrequency: once a year\\nSource: https://www.eventseye.com/
+ fairs/f-propulsion-future-fuels-conference-17702-1.html
+LOCATION:Hamburg\, Germany
+URL:https://www.eventseye.com/fairs/f-propulsion-future-fuels-conference-17
+ 702-1.html
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:STRETCH & SHRINK FILM NORTH AMERICA — Savannah\, GA\, USA
@@ -1260,357 +1260,6 @@ DESCRIPTION:DUAL-USE Poland Expo is an international B2B exhibition dedicat
  -use-poland-expo-34574-1.html
 LOCATION:Warsaw\, Poland
 URL:https://www.eventseye.com/fairs/f-dual-use-poland-expo-34574-1.html
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:ITS CANADA ANNUAL CONFERENCE — Montreal\, QC\, Canada
-DTSTART;VALUE=DATE:20270601
-DTEND;VALUE=DATE:20270604
-UID:f-its-canada-annual-conference-16987-1@eventseye.impio-vault
-DESCRIPTION:ITS Canada defines Intelligent Transportation Systems (ITS) as 
- the application of advanced and emerging technologies (computers\, sensors
- \, control\, communications\, and electronic devices) in transportation\\n
- Frequency: once a year\\nSource: https://www.eventseye.com/fairs/f-its-can
- ada-annual-conference-16987-1.html
-LOCATION:Montreal\, QC\, Canada
-URL:https://www.eventseye.com/fairs/f-its-canada-annual-conference-16987-1.
- html
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:AI & BIG DATA SHOW — Seoul\, Korea South
-DTSTART;VALUE=DATE:20270602
-DTEND;VALUE=DATE:20270605
-UID:f-ai-big-data-show-32318-1@eventseye.impio-vault
-DESCRIPTION:Experience the new future connected by technology at the AI & B
- ig Data Show\, where innovation spans the entire industry - from manufactu
- ring and production to distribution\, delivery\, and consumption\\nVenue: 
- COEX Exhibition Center\\nFrequency: once a year\\nSource: https://www.even
- tseye.com/fairs/f-ai-big-data-show-32318-1.html
-LOCATION:Seoul\, Korea South
-URL:https://www.eventseye.com/fairs/f-ai-big-data-show-32318-1.html
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:SMART TECH SHOW — Seoul\, Korea South
-DTSTART;VALUE=DATE:20270602
-DTEND;VALUE=DATE:20270605
-UID:f-smart-tech-show-28261-1@eventseye.impio-vault
-DESCRIPTION:Smart Tech Show is a leading technology show that bring all tog
- ether from startups\, corporates and VCs (Venture capital) to ignite busin
- ess transformation for the next generation technology\\nVenue: COEX Exhibi
- tion Center\\nFrequency: once a year\\nSource: https://www.eventseye.com/f
- airs/f-smart-tech-show-28261-1.html
-LOCATION:Seoul\, Korea South
-URL:https://www.eventseye.com/fairs/f-smart-tech-show-28261-1.html
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:AIAA AVIATION AND AERONAUTICS FORUM — San Diego\, CA\, USA
-DTSTART;VALUE=DATE:20270607
-DTEND;VALUE=DATE:20270612
-UID:f-aiaa-aviation-and-aeronautics-forum-24381-1@eventseye.impio-vault
-DESCRIPTION:American Institute of Aeronautics and Astronautics Annual Forum
- . AIAA AVIATION AND AERONAUTICS FORUM offers B2B networking for the Indust
- ry\, latest aircraft designs\, new technologies\, engineering solutions\, 
- air traffic control support\, system development\\nFrequency: once a year\
- \nSource: https://www.eventseye.com/fairs/f-aiaa-aviation-and-aeronautics-
- forum-24381-1.html
-LOCATION:San Diego\, CA\, USA
-URL:https://www.eventseye.com/fairs/f-aiaa-aviation-and-aeronautics-forum-2
- 4381-1.html
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:ISC - HIGH PERFORMANCE — Hamburg\, Germany
-DTSTART;VALUE=DATE:20270607
-DTEND;VALUE=DATE:20270612
-UID:f-isc-high-performance-25044-1@eventseye.impio-vault
-DESCRIPTION:High Performance Computing\, Networking and Storage Event. ISC 
- High Performance focuses on HPC technological development and its applicat
- ion in scientific fields\, as well as its adoption in commercial environme
- nts\\nVenue: Hamburg Messe und Congress\\nFrequency: once a year\\nSource:
-  https://www.eventseye.com/fairs/f-isc-high-performance-25044-1.html
-LOCATION:Hamburg\, Germany
-URL:https://www.eventseye.com/fairs/f-isc-high-performance-25044-1.html
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:FISITA - WORLD MOBILITY CONFERENCE — Barcelona\, Spain
-DTSTART;VALUE=DATE:20270608
-DTEND;VALUE=DATE:20270611
-UID:f-fisita-world-mobility-conference-1013-1@eventseye.impio-vault
-DESCRIPTION:The FISITA World Mobility Conference (WMC) is a unique meeting 
- of technology leaders and experts from the world’s leading automotive an
- d mobility brands and one of the most important events in the internationa
- l mobility systems calendar\\nVenue: Palau de Congressos de Catalunya\\nFr
- equency: every 2 years\\nSource: https://www.eventseye.com/fairs/f-fisita-
- world-mobility-conference-1013-1.html
-LOCATION:Barcelona\, Spain
-URL:https://www.eventseye.com/fairs/f-fisita-world-mobility-conference-1013
- -1.html
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:AEE EAST CONFERENCE & EXPO — Providence\, RI\, USA
-DTSTART;VALUE=DATE:20270609
-DTEND;VALUE=DATE:20270611
-UID:f-aee-east-conference-expo-28912-1@eventseye.impio-vault
-DESCRIPTION:AEE East brings together energy professionals from commercial\,
-  industrial\, institutional\, and governmental sectors to learn about the 
- latest energy-saving strategies\, products\, services\, and technologies\\
- nFrequency: every 2 years\\nSource: https://www.eventseye.com/fairs/f-aee-
- east-conference-expo-28912-1.html
-LOCATION:Providence\, RI\, USA
-URL:https://www.eventseye.com/fairs/f-aee-east-conference-expo-28912-1.html
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:DESIGN + ENGINEERING EXPO — Birmingham\, UK - United Kingdom
-DTSTART;VALUE=DATE:20270609
-DTEND;VALUE=DATE:20270611
-UID:f-design-engineering-expo-33016-1@eventseye.impio-vault
-DESCRIPTION:Design & Engineering Expo is made for designers and engineering
-  professionals from all tiers of the supply chain looking to reduce costs\
- , streamline and optimise future strategy\\nVenue: National Exhibition Cen
- tre\\nFrequency: once a year\\nSource: https://www.eventseye.com/fairs/f-d
- esign-engineering-expo-33016-1.html
-LOCATION:Birmingham\, UK - United Kingdom
-URL:https://www.eventseye.com/fairs/f-design-engineering-expo-33016-1.html
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:GLASSMAN EUROPE — Istanbul\, Turkey
-DTSTART;VALUE=DATE:20270609
-DTEND;VALUE=DATE:20270611
-UID:f-glassman-europe-1152-1@eventseye.impio-vault
-DESCRIPTION:International trade fair and conference on novelties in the gla
- ss industry. Witness ground-breaking technologies\, sustainable solutions\
- , and global networking that redefine what's possible in the glass industr
- y\\nFrequency: every 2 years\\nSource: https://www.eventseye.com/fairs/f-g
- lassman-europe-1152-1.html
-LOCATION:Istanbul\, Turkey
-URL:https://www.eventseye.com/fairs/f-glassman-europe-1152-1.html
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:HARDWARE PIONEERS MAX — London\, UK - United Kingdom
-DTSTART;VALUE=DATE:20270609
-DTEND;VALUE=DATE:20270611
-UID:f-hardware-pioneers-max-29883-1@eventseye.impio-vault
-DESCRIPTION:UK's largest exhibition and conference dedicated to cutting-edg
- e technologies\, solutions and tools for innovation-driven engineering tea
- ms\\nVenue: ExCeL\\nFrequency: once a year\\nSource: https://www.eventseye
- .com/fairs/f-hardware-pioneers-max-29883-1.html
-LOCATION:London\, UK - United Kingdom
-URL:https://www.eventseye.com/fairs/f-hardware-pioneers-max-29883-1.html
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:LAB ASIA — Kuala Lumpur\, Malaysia
-DTSTART;VALUE=DATE:20270609
-DTEND;VALUE=DATE:20270612
-UID:f-lab-asia-20015-1@eventseye.impio-vault
-DESCRIPTION:International Scientific and Laboratory Equipment Exhibition & 
- Conference in Asia. LAB ASIA promotes the development of R&D\, testing and
-  analysis technology in pharmaceutical and biotechnology fields\\nVenue: K
- uala Lumpur Convention Centre (KLCC)\\nFrequency: every 2 years\\nSource: 
- https://www.eventseye.com/fairs/f-lab-asia-20015-1.html
-LOCATION:Kuala Lumpur\, Malaysia
-URL:https://www.eventseye.com/fairs/f-lab-asia-20015-1.html
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:SMART FACTORY EXPO — Birmingham\, UK - United Kingdom
-DTSTART;VALUE=DATE:20270609
-DTEND;VALUE=DATE:20270611
-UID:f-smart-factory-expo-33018-1@eventseye.impio-vault
-DESCRIPTION:Designed to allow manufacturers to be the most efficient\, Fact
- ory Expo is where change-makers can find the insights\, the solutions\, an
- d the connections for their digital transformation projects\\nVenue: Natio
- nal Exhibition Centre\\nFrequency: once a year\\nSource: https://www.event
- seye.com/fairs/f-smart-factory-expo-33018-1.html
-LOCATION:Birmingham\, UK - United Kingdom
-URL:https://www.eventseye.com/fairs/f-smart-factory-expo-33018-1.html
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:SMART MANUFACTURING WEEK — Birmingham\, UK - United Kingdom
-DTSTART;VALUE=DATE:20270609
-DTEND;VALUE=DATE:20270611
-UID:f-smart-manufacturing-week-33015-1@eventseye.impio-vault
-DESCRIPTION:Smart Manufacturing Week. Free-to-attend sessions delivered by 
- manufacturing and engineering experts covering Design & Innovation\, Maint
- enance\, IIoT & Connectivity\, Digital Transformation\, Data & AI\, STEM (
- science\, technology\, engineering\, mathematics)...\\nVenue: National Exh
- ibition Centre\\nFrequency: once a year\\nSource: https://www.eventseye.co
- m/fairs/f-smart-manufacturing-week-33015-1.html
-LOCATION:Birmingham\, UK - United Kingdom
-URL:https://www.eventseye.com/fairs/f-smart-manufacturing-week-33015-1.html
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:ANS ANNUAL MEETING — Lake Buena Vista\, FL\, USA
-DTSTART;VALUE=DATE:20270613
-DTEND;VALUE=DATE:20270617
-UID:f-ans-annual-meeting-17589-1@eventseye.impio-vault
-DESCRIPTION:American Nuclear Society Annual Meeting. One of the largest gat
- herings of nuclear professionals & leaders from across the nuclear science
-  and technology landscape. Several outstanding hot-topic technical session
- s and popular plenary speakers\\nVenue: Hilton Orlando Buena Vista Palace\
- \nFrequency: once a year\\nSource: https://www.eventseye.com/fairs/f-ans-a
- nnual-meeting-17589-1.html
-LOCATION:Lake Buena Vista\, FL\, USA
-URL:https://www.eventseye.com/fairs/f-ans-annual-meeting-17589-1.html
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:AUTONOMOUS SHIP EXPO — Barcelona\, Spain
-DTSTART;VALUE=DATE:20270616
-DTEND;VALUE=DATE:20270618
-UID:f-autonomous-ship-expo-31291-1@eventseye.impio-vault
-DESCRIPTION:Autonomous Ship Expo conveniently brings together the latest au
- tonomous navigation technology and automated onboard systems developers\; 
- sensor technology\; e-navigation systems\; automation software and maritim
- e remote-control technology providers\\nVenue: Fira de Barcelona - Recinto
-  Montjuïc\\nFrequency: once a year\\nSource: https://www.eventseye.com/fa
- irs/f-autonomous-ship-expo-31291-1.html
-LOCATION:Barcelona\, Spain
-URL:https://www.eventseye.com/fairs/f-autonomous-ship-expo-31291-1.html
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:BIOPH CHINA — Shanghai\, China
-DTSTART;VALUE=DATE:20270616
-DTEND;VALUE=DATE:20270619
-UID:f-bioph-china-19553-1@eventseye.impio-vault
-DESCRIPTION:Exhibition of Bio-solutions for pharma. BioPh offers an ideal p
- latform for biopharma companies\, drug discovery organizations\, pharma ma
- nufacturers and scientific research institutions to create new partnership
- s and discuss the latest trends\\nVenue: Shanghai New International Expo C
- entre - SNIEC\\nFrequency: once a year\\nSource: https://www.eventseye.com
- /fairs/f-bioph-china-19553-1.html
-LOCATION:Shanghai\, China
-URL:https://www.eventseye.com/fairs/f-bioph-china-19553-1.html
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:VIVA TECHNOLOGY — Paris\, France
-DTSTART;VALUE=DATE:20270616
-DTEND;VALUE=DATE:20270620
-UID:f-viva-technology-29093-1@eventseye.impio-vault
-DESCRIPTION:Europe’s biggest startup and tech event. VivaTech is the plac
- e to be to showcase your innovation ecosystem\, to highlight your latest t
- echnologies\, and to collaborate with startups. But also to accelerate the
-  digital transformation of your company\\nVenue: Paris Expo Porte de Versa
- illes\\nFrequency: once a year\\nSource: https://www.eventseye.com/fairs/f
- -viva-technology-29093-1.html
-LOCATION:Paris\, France
-URL:https://www.eventseye.com/fairs/f-viva-technology-29093-1.html
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:RETALFV — Rome\, Italy
-DTSTART;VALUE=DATE:20270617
-DTEND;VALUE=DATE:20270619
-UID:f-retalfv-32577-1@eventseye.impio-vault
-DESCRIPTION:Italian Photovoltaic Energy Conference. The ReteIFV Conference 
- supports the achievement of national and international goals for decarboni
- zation of the energy system\\nFrequency: once a year\\nSource: https://www
- .eventseye.com/fairs/f-retalfv-32577-1.html
-LOCATION:Rome\, Italy
-URL:https://www.eventseye.com/fairs/f-retalfv-32577-1.html
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:METEC — Dusseldorf\, Germany
-DTSTART;VALUE=DATE:20270621
-DTEND;VALUE=DATE:20270626
-UID:f-metec-1823-1@eventseye.impio-vault
-DESCRIPTION:International Exhibition for Metallurgical Technology with Cong
- ress. The world's best experts in the metallurgical industry meet here to 
- exchange ideas and experiences\\nVenue: Düsseldorf Exhibition Centre\\nFr
- equency: every 4 years\\nSource: https://www.eventseye.com/fairs/f-metec-1
- 823-1.html
-LOCATION:Dusseldorf\, Germany
-URL:https://www.eventseye.com/fairs/f-metec-1823-1.html
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:IPC -INTERNATIONAL SCIENTIFIC CONFERENCE ON PROBIOTICS\, PREBIOTICS
- \, GUT MICROBIOTA AND HEALTH — Krakow\, Poland
-DTSTART;VALUE=DATE:20270622
-DTEND;VALUE=DATE:20270625
-UID:f-ipc-international-scientific-conference-on-probiotics-prebiotics-gut-microbiota-and-health-32762-1@eventseye.impio-vault
-DESCRIPTION:At IPC\, scientists from academia and industry will present cur
- rent advances in the research\, production and use of probiotics\, prebiot
- ics\, microbiome modulators\, pharmabiotics\, live biotherapeutic products
- \, postbiotics\, psychobiotics\\nFrequency: once a year\\nSource: https://
- www.eventseye.com/fairs/f-ipc-international-scientific-conference-on-probi
- otics-prebiotics-gut-microbiota-and-health-32762-1.html
-LOCATION:Krakow\, Poland
-URL:https://www.eventseye.com/fairs/f-ipc-international-scientific-conferen
- ce-on-probiotics-prebiotics-gut-microbiota-and-health-32762-1.html
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:PV MODULETECH USA — Napa\, CA\, USA
-DTSTART;VALUE=DATE:20270622
-DTEND;VALUE=DATE:20270624
-UID:f-pv-moduletech-usa-32847-1@eventseye.impio-vault
-DESCRIPTION:PV ModuleTech USA is a conference dedicated to the U.S. utility
-  scale solar sector. The event will gather the key stakeholders from solar
-  developers\, solar asset owners and investors\, PV manufacturing\, policy
- -making...\\nVenue: Napa Valley Marriott Hotel & Spa\\nFrequency: once a y
- ear\\nSource: https://www.eventseye.com/fairs/f-pv-moduletech-usa-32847-1.
- html
-LOCATION:Napa\, CA\, USA
-URL:https://www.eventseye.com/fairs/f-pv-moduletech-usa-32847-1.html
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:SIFER — Lille\, France
-DTSTART;VALUE=DATE:20270622
-DTEND;VALUE=DATE:20270625
-UID:f-sifer-2479-1@eventseye.impio-vault
-DESCRIPTION:The France's most awaited rail industry event. As the showcase 
- event for France's dynamic railway supply industry\, it sets the scene for
-  wide-ranging and productive exchanges on the future of the industry\\nVen
- ue: Lille Grand Palais\\nFrequency: every 2 years\\nSource: https://www.ev
- entseye.com/fairs/f-sifer-2479-1.html
-LOCATION:Lille\, France
-URL:https://www.eventseye.com/fairs/f-sifer-2479-1.html
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:EBME EXPO — Coventry\, UK - United Kingdom
-DTSTART;VALUE=DATE:20270623
-DTEND;VALUE=DATE:20270625
-UID:f-ebme-expo-27410-1@eventseye.impio-vault
-DESCRIPTION:Electronic and Biomedical Engineering (EBME) Conference & Exhib
- ition. The EBME Expo has been operating has established itself as the UK's
-  largest gathering of clinical engineers\, EBME managers\, and support sta
- ff\\nVenue: Coventry Building Society Arena\\nFrequency: once a year\\nSou
- rce: https://www.eventseye.com/fairs/f-ebme-expo-27410-1.html
-LOCATION:Coventry\, UK - United Kingdom
-URL:https://www.eventseye.com/fairs/f-ebme-expo-27410-1.html
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:SPACE TECH EXPO USA — Anaheim\, CA\, USA
-DTSTART;VALUE=DATE:20270629
-DTEND;VALUE=DATE:20270702
-UID:f-space-tech-expo-usa-32840-1@eventseye.impio-vault
-DESCRIPTION:Space Tech Expo USA truly highlights the strong momentum and vi
- tality of the space sector\, while also showcasing the rapid growth of the
-  space economy and the exciting opportunities it offers\\nVenue: Anaheim C
- onvention Center\\nFrequency: once a year\\nSource: https://www.eventseye.
- com/fairs/f-space-tech-expo-usa-32840-1.html
-LOCATION:Anaheim\, CA\, USA
-URL:https://www.eventseye.com/fairs/f-space-tech-expo-usa-32840-1.html
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:BIOPHARMA EXPO - TOKYO — Tokyo\, Japan
-DTSTART;VALUE=DATE:20270630
-DTEND;VALUE=DATE:20270703
-UID:f-biopharma-expo-tokyo-24727-1@eventseye.impio-vault
-DESCRIPTION:BioPharma Expo is Japan's largest exhibition for biopharmaceuti
- cal R&D and manufacturing technologies. The exhibition covers R&D\, manufa
- cturing\, engineering technologies and contract manufacturing (CDMO/CMO)\\
- nVenue: Tokyo International Exhibition Center (Tokyo Big Sight)\\nFrequenc
- y: once a year\\nSource: https://www.eventseye.com/fairs/f-biopharma-expo-
- tokyo-24727-1.html
-LOCATION:Tokyo\, Japan
-URL:https://www.eventseye.com/fairs/f-biopharma-expo-tokyo-24727-1.html
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:PHARMALAB EXPO - TOKYO — Tokyo\, Japan
-DTSTART;VALUE=DATE:20270630
-DTEND;VALUE=DATE:20270703
-UID:f-pharmalab-expo-tokyo-21073-1@eventseye.impio-vault
-DESCRIPTION:PharmaLab Expo is an Asia's leading exhibition for drug discove
- ry and pharma R&D technologies\, Life Science & Biotechnology Exhibition\\
- nVenue: Tokyo International Exhibition Center (Tokyo Big Sight)\\nFrequenc
- y: once a year\\nSource: https://www.eventseye.com/fairs/f-pharmalab-expo-
- tokyo-21073-1.html
-LOCATION:Tokyo\, Japan
-URL:https://www.eventseye.com/fairs/f-pharmalab-expo-tokyo-21073-1.html
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:FINTECH INDIA — New Delhi\, India
@@ -2957,6 +2606,357 @@ URL:https://www.eventseye.com/fairs/f-spie-nanoscience-engineering-(part-of
  -optics-photonics)-12033-1.html
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:ITS CANADA ANNUAL CONFERENCE — Montreal\, QC\, Canada
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270604
+UID:f-its-canada-annual-conference-16987-1@eventseye.impio-vault
+DESCRIPTION:ITS Canada defines Intelligent Transportation Systems (ITS) as 
+ the application of advanced and emerging technologies (computers\, sensors
+ \, control\, communications\, and electronic devices) in transportation\\n
+ Frequency: once a year\\nSource: https://www.eventseye.com/fairs/f-its-can
+ ada-annual-conference-16987-1.html
+LOCATION:Montreal\, QC\, Canada
+URL:https://www.eventseye.com/fairs/f-its-canada-annual-conference-16987-1.
+ html
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:AI & BIG DATA SHOW — Seoul\, Korea South
+DTSTART;VALUE=DATE:20270602
+DTEND;VALUE=DATE:20270605
+UID:f-ai-big-data-show-32318-1@eventseye.impio-vault
+DESCRIPTION:Experience the new future connected by technology at the AI & B
+ ig Data Show\, where innovation spans the entire industry - from manufactu
+ ring and production to distribution\, delivery\, and consumption\\nVenue: 
+ COEX Exhibition Center\\nFrequency: once a year\\nSource: https://www.even
+ tseye.com/fairs/f-ai-big-data-show-32318-1.html
+LOCATION:Seoul\, Korea South
+URL:https://www.eventseye.com/fairs/f-ai-big-data-show-32318-1.html
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:SMART TECH SHOW — Seoul\, Korea South
+DTSTART;VALUE=DATE:20270602
+DTEND;VALUE=DATE:20270605
+UID:f-smart-tech-show-28261-1@eventseye.impio-vault
+DESCRIPTION:Smart Tech Show is a leading technology show that bring all tog
+ ether from startups\, corporates and VCs (Venture capital) to ignite busin
+ ess transformation for the next generation technology\\nVenue: COEX Exhibi
+ tion Center\\nFrequency: once a year\\nSource: https://www.eventseye.com/f
+ airs/f-smart-tech-show-28261-1.html
+LOCATION:Seoul\, Korea South
+URL:https://www.eventseye.com/fairs/f-smart-tech-show-28261-1.html
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:AIAA AVIATION AND AERONAUTICS FORUM — San Diego\, CA\, USA
+DTSTART;VALUE=DATE:20270607
+DTEND;VALUE=DATE:20270612
+UID:f-aiaa-aviation-and-aeronautics-forum-24381-1@eventseye.impio-vault
+DESCRIPTION:American Institute of Aeronautics and Astronautics Annual Forum
+ . AIAA AVIATION AND AERONAUTICS FORUM offers B2B networking for the Indust
+ ry\, latest aircraft designs\, new technologies\, engineering solutions\, 
+ air traffic control support\, system development\\nFrequency: once a year\
+ \nSource: https://www.eventseye.com/fairs/f-aiaa-aviation-and-aeronautics-
+ forum-24381-1.html
+LOCATION:San Diego\, CA\, USA
+URL:https://www.eventseye.com/fairs/f-aiaa-aviation-and-aeronautics-forum-2
+ 4381-1.html
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:ISC - HIGH PERFORMANCE — Hamburg\, Germany
+DTSTART;VALUE=DATE:20270607
+DTEND;VALUE=DATE:20270612
+UID:f-isc-high-performance-25044-1@eventseye.impio-vault
+DESCRIPTION:High Performance Computing\, Networking and Storage Event. ISC 
+ High Performance focuses on HPC technological development and its applicat
+ ion in scientific fields\, as well as its adoption in commercial environme
+ nts\\nVenue: Hamburg Messe und Congress\\nFrequency: once a year\\nSource:
+  https://www.eventseye.com/fairs/f-isc-high-performance-25044-1.html
+LOCATION:Hamburg\, Germany
+URL:https://www.eventseye.com/fairs/f-isc-high-performance-25044-1.html
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:FISITA - WORLD MOBILITY CONFERENCE — Barcelona\, Spain
+DTSTART;VALUE=DATE:20270608
+DTEND;VALUE=DATE:20270611
+UID:f-fisita-world-mobility-conference-1013-1@eventseye.impio-vault
+DESCRIPTION:The FISITA World Mobility Conference (WMC) is a unique meeting 
+ of technology leaders and experts from the world’s leading automotive an
+ d mobility brands and one of the most important events in the internationa
+ l mobility systems calendar\\nVenue: Palau de Congressos de Catalunya\\nFr
+ equency: every 2 years\\nSource: https://www.eventseye.com/fairs/f-fisita-
+ world-mobility-conference-1013-1.html
+LOCATION:Barcelona\, Spain
+URL:https://www.eventseye.com/fairs/f-fisita-world-mobility-conference-1013
+ -1.html
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:AEE EAST CONFERENCE & EXPO — Providence\, RI\, USA
+DTSTART;VALUE=DATE:20270609
+DTEND;VALUE=DATE:20270611
+UID:f-aee-east-conference-expo-28912-1@eventseye.impio-vault
+DESCRIPTION:AEE East brings together energy professionals from commercial\,
+  industrial\, institutional\, and governmental sectors to learn about the 
+ latest energy-saving strategies\, products\, services\, and technologies\\
+ nFrequency: every 2 years\\nSource: https://www.eventseye.com/fairs/f-aee-
+ east-conference-expo-28912-1.html
+LOCATION:Providence\, RI\, USA
+URL:https://www.eventseye.com/fairs/f-aee-east-conference-expo-28912-1.html
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:DESIGN + ENGINEERING EXPO — Birmingham\, UK - United Kingdom
+DTSTART;VALUE=DATE:20270609
+DTEND;VALUE=DATE:20270611
+UID:f-design-engineering-expo-33016-1@eventseye.impio-vault
+DESCRIPTION:Design & Engineering Expo is made for designers and engineering
+  professionals from all tiers of the supply chain looking to reduce costs\
+ , streamline and optimise future strategy\\nVenue: National Exhibition Cen
+ tre\\nFrequency: once a year\\nSource: https://www.eventseye.com/fairs/f-d
+ esign-engineering-expo-33016-1.html
+LOCATION:Birmingham\, UK - United Kingdom
+URL:https://www.eventseye.com/fairs/f-design-engineering-expo-33016-1.html
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:GLASSMAN EUROPE — Istanbul\, Turkey
+DTSTART;VALUE=DATE:20270609
+DTEND;VALUE=DATE:20270611
+UID:f-glassman-europe-1152-1@eventseye.impio-vault
+DESCRIPTION:International trade fair and conference on novelties in the gla
+ ss industry. Witness ground-breaking technologies\, sustainable solutions\
+ , and global networking that redefine what's possible in the glass industr
+ y\\nFrequency: every 2 years\\nSource: https://www.eventseye.com/fairs/f-g
+ lassman-europe-1152-1.html
+LOCATION:Istanbul\, Turkey
+URL:https://www.eventseye.com/fairs/f-glassman-europe-1152-1.html
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:HARDWARE PIONEERS MAX — London\, UK - United Kingdom
+DTSTART;VALUE=DATE:20270609
+DTEND;VALUE=DATE:20270611
+UID:f-hardware-pioneers-max-29883-1@eventseye.impio-vault
+DESCRIPTION:UK's largest exhibition and conference dedicated to cutting-edg
+ e technologies\, solutions and tools for innovation-driven engineering tea
+ ms\\nVenue: ExCeL\\nFrequency: once a year\\nSource: https://www.eventseye
+ .com/fairs/f-hardware-pioneers-max-29883-1.html
+LOCATION:London\, UK - United Kingdom
+URL:https://www.eventseye.com/fairs/f-hardware-pioneers-max-29883-1.html
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:LAB ASIA — Kuala Lumpur\, Malaysia
+DTSTART;VALUE=DATE:20270609
+DTEND;VALUE=DATE:20270612
+UID:f-lab-asia-20015-1@eventseye.impio-vault
+DESCRIPTION:International Scientific and Laboratory Equipment Exhibition & 
+ Conference in Asia. LAB ASIA promotes the development of R&D\, testing and
+  analysis technology in pharmaceutical and biotechnology fields\\nVenue: K
+ uala Lumpur Convention Centre (KLCC)\\nFrequency: every 2 years\\nSource: 
+ https://www.eventseye.com/fairs/f-lab-asia-20015-1.html
+LOCATION:Kuala Lumpur\, Malaysia
+URL:https://www.eventseye.com/fairs/f-lab-asia-20015-1.html
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:SMART FACTORY EXPO — Birmingham\, UK - United Kingdom
+DTSTART;VALUE=DATE:20270609
+DTEND;VALUE=DATE:20270611
+UID:f-smart-factory-expo-33018-1@eventseye.impio-vault
+DESCRIPTION:Designed to allow manufacturers to be the most efficient\, Fact
+ ory Expo is where change-makers can find the insights\, the solutions\, an
+ d the connections for their digital transformation projects\\nVenue: Natio
+ nal Exhibition Centre\\nFrequency: once a year\\nSource: https://www.event
+ seye.com/fairs/f-smart-factory-expo-33018-1.html
+LOCATION:Birmingham\, UK - United Kingdom
+URL:https://www.eventseye.com/fairs/f-smart-factory-expo-33018-1.html
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:SMART MANUFACTURING WEEK — Birmingham\, UK - United Kingdom
+DTSTART;VALUE=DATE:20270609
+DTEND;VALUE=DATE:20270611
+UID:f-smart-manufacturing-week-33015-1@eventseye.impio-vault
+DESCRIPTION:Smart Manufacturing Week. Free-to-attend sessions delivered by 
+ manufacturing and engineering experts covering Design & Innovation\, Maint
+ enance\, IIoT & Connectivity\, Digital Transformation\, Data & AI\, STEM (
+ science\, technology\, engineering\, mathematics)...\\nVenue: National Exh
+ ibition Centre\\nFrequency: once a year\\nSource: https://www.eventseye.co
+ m/fairs/f-smart-manufacturing-week-33015-1.html
+LOCATION:Birmingham\, UK - United Kingdom
+URL:https://www.eventseye.com/fairs/f-smart-manufacturing-week-33015-1.html
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:ANS ANNUAL MEETING — Lake Buena Vista\, FL\, USA
+DTSTART;VALUE=DATE:20270613
+DTEND;VALUE=DATE:20270617
+UID:f-ans-annual-meeting-17589-1@eventseye.impio-vault
+DESCRIPTION:American Nuclear Society Annual Meeting. One of the largest gat
+ herings of nuclear professionals & leaders from across the nuclear science
+  and technology landscape. Several outstanding hot-topic technical session
+ s and popular plenary speakers\\nVenue: Hilton Orlando Buena Vista Palace\
+ \nFrequency: once a year\\nSource: https://www.eventseye.com/fairs/f-ans-a
+ nnual-meeting-17589-1.html
+LOCATION:Lake Buena Vista\, FL\, USA
+URL:https://www.eventseye.com/fairs/f-ans-annual-meeting-17589-1.html
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:AUTONOMOUS SHIP EXPO — Barcelona\, Spain
+DTSTART;VALUE=DATE:20270616
+DTEND;VALUE=DATE:20270618
+UID:f-autonomous-ship-expo-31291-1@eventseye.impio-vault
+DESCRIPTION:Autonomous Ship Expo conveniently brings together the latest au
+ tonomous navigation technology and automated onboard systems developers\; 
+ sensor technology\; e-navigation systems\; automation software and maritim
+ e remote-control technology providers\\nVenue: Fira de Barcelona - Recinto
+  Montjuïc\\nFrequency: once a year\\nSource: https://www.eventseye.com/fa
+ irs/f-autonomous-ship-expo-31291-1.html
+LOCATION:Barcelona\, Spain
+URL:https://www.eventseye.com/fairs/f-autonomous-ship-expo-31291-1.html
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:BIOPH CHINA — Shanghai\, China
+DTSTART;VALUE=DATE:20270616
+DTEND;VALUE=DATE:20270619
+UID:f-bioph-china-19553-1@eventseye.impio-vault
+DESCRIPTION:Exhibition of Bio-solutions for pharma. BioPh offers an ideal p
+ latform for biopharma companies\, drug discovery organizations\, pharma ma
+ nufacturers and scientific research institutions to create new partnership
+ s and discuss the latest trends\\nVenue: Shanghai New International Expo C
+ entre - SNIEC\\nFrequency: once a year\\nSource: https://www.eventseye.com
+ /fairs/f-bioph-china-19553-1.html
+LOCATION:Shanghai\, China
+URL:https://www.eventseye.com/fairs/f-bioph-china-19553-1.html
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:VIVA TECHNOLOGY — Paris\, France
+DTSTART;VALUE=DATE:20270616
+DTEND;VALUE=DATE:20270620
+UID:f-viva-technology-29093-1@eventseye.impio-vault
+DESCRIPTION:Europe’s biggest startup and tech event. VivaTech is the plac
+ e to be to showcase your innovation ecosystem\, to highlight your latest t
+ echnologies\, and to collaborate with startups. But also to accelerate the
+  digital transformation of your company\\nVenue: Paris Expo Porte de Versa
+ illes\\nFrequency: once a year\\nSource: https://www.eventseye.com/fairs/f
+ -viva-technology-29093-1.html
+LOCATION:Paris\, France
+URL:https://www.eventseye.com/fairs/f-viva-technology-29093-1.html
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:RETALFV — Rome\, Italy
+DTSTART;VALUE=DATE:20270617
+DTEND;VALUE=DATE:20270619
+UID:f-retalfv-32577-1@eventseye.impio-vault
+DESCRIPTION:Italian Photovoltaic Energy Conference. The ReteIFV Conference 
+ supports the achievement of national and international goals for decarboni
+ zation of the energy system\\nFrequency: once a year\\nSource: https://www
+ .eventseye.com/fairs/f-retalfv-32577-1.html
+LOCATION:Rome\, Italy
+URL:https://www.eventseye.com/fairs/f-retalfv-32577-1.html
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:METEC — Dusseldorf\, Germany
+DTSTART;VALUE=DATE:20270621
+DTEND;VALUE=DATE:20270626
+UID:f-metec-1823-1@eventseye.impio-vault
+DESCRIPTION:International Exhibition for Metallurgical Technology with Cong
+ ress. The world's best experts in the metallurgical industry meet here to 
+ exchange ideas and experiences\\nVenue: Düsseldorf Exhibition Centre\\nFr
+ equency: every 4 years\\nSource: https://www.eventseye.com/fairs/f-metec-1
+ 823-1.html
+LOCATION:Dusseldorf\, Germany
+URL:https://www.eventseye.com/fairs/f-metec-1823-1.html
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:IPC -INTERNATIONAL SCIENTIFIC CONFERENCE ON PROBIOTICS\, PREBIOTICS
+ \, GUT MICROBIOTA AND HEALTH — Krakow\, Poland
+DTSTART;VALUE=DATE:20270622
+DTEND;VALUE=DATE:20270625
+UID:f-ipc-international-scientific-conference-on-probiotics-prebiotics-gut-microbiota-and-health-32762-1@eventseye.impio-vault
+DESCRIPTION:At IPC\, scientists from academia and industry will present cur
+ rent advances in the research\, production and use of probiotics\, prebiot
+ ics\, microbiome modulators\, pharmabiotics\, live biotherapeutic products
+ \, postbiotics\, psychobiotics\\nFrequency: once a year\\nSource: https://
+ www.eventseye.com/fairs/f-ipc-international-scientific-conference-on-probi
+ otics-prebiotics-gut-microbiota-and-health-32762-1.html
+LOCATION:Krakow\, Poland
+URL:https://www.eventseye.com/fairs/f-ipc-international-scientific-conferen
+ ce-on-probiotics-prebiotics-gut-microbiota-and-health-32762-1.html
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:PV MODULETECH USA — Napa\, CA\, USA
+DTSTART;VALUE=DATE:20270622
+DTEND;VALUE=DATE:20270624
+UID:f-pv-moduletech-usa-32847-1@eventseye.impio-vault
+DESCRIPTION:PV ModuleTech USA is a conference dedicated to the U.S. utility
+  scale solar sector. The event will gather the key stakeholders from solar
+  developers\, solar asset owners and investors\, PV manufacturing\, policy
+ -making...\\nVenue: Napa Valley Marriott Hotel & Spa\\nFrequency: once a y
+ ear\\nSource: https://www.eventseye.com/fairs/f-pv-moduletech-usa-32847-1.
+ html
+LOCATION:Napa\, CA\, USA
+URL:https://www.eventseye.com/fairs/f-pv-moduletech-usa-32847-1.html
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:SIFER — Lille\, France
+DTSTART;VALUE=DATE:20270622
+DTEND;VALUE=DATE:20270625
+UID:f-sifer-2479-1@eventseye.impio-vault
+DESCRIPTION:The France's most awaited rail industry event. As the showcase 
+ event for France's dynamic railway supply industry\, it sets the scene for
+  wide-ranging and productive exchanges on the future of the industry\\nVen
+ ue: Lille Grand Palais\\nFrequency: every 2 years\\nSource: https://www.ev
+ entseye.com/fairs/f-sifer-2479-1.html
+LOCATION:Lille\, France
+URL:https://www.eventseye.com/fairs/f-sifer-2479-1.html
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:EBME EXPO — Coventry\, UK - United Kingdom
+DTSTART;VALUE=DATE:20270623
+DTEND;VALUE=DATE:20270625
+UID:f-ebme-expo-27410-1@eventseye.impio-vault
+DESCRIPTION:Electronic and Biomedical Engineering (EBME) Conference & Exhib
+ ition. The EBME Expo has been operating has established itself as the UK's
+  largest gathering of clinical engineers\, EBME managers\, and support sta
+ ff\\nVenue: Coventry Building Society Arena\\nFrequency: once a year\\nSou
+ rce: https://www.eventseye.com/fairs/f-ebme-expo-27410-1.html
+LOCATION:Coventry\, UK - United Kingdom
+URL:https://www.eventseye.com/fairs/f-ebme-expo-27410-1.html
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:SPACE TECH EXPO USA — Anaheim\, CA\, USA
+DTSTART;VALUE=DATE:20270629
+DTEND;VALUE=DATE:20270702
+UID:f-space-tech-expo-usa-32840-1@eventseye.impio-vault
+DESCRIPTION:Space Tech Expo USA truly highlights the strong momentum and vi
+ tality of the space sector\, while also showcasing the rapid growth of the
+  space economy and the exciting opportunities it offers\\nVenue: Anaheim C
+ onvention Center\\nFrequency: once a year\\nSource: https://www.eventseye.
+ com/fairs/f-space-tech-expo-usa-32840-1.html
+LOCATION:Anaheim\, CA\, USA
+URL:https://www.eventseye.com/fairs/f-space-tech-expo-usa-32840-1.html
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:BIOPHARMA EXPO - TOKYO — Tokyo\, Japan
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270703
+UID:f-biopharma-expo-tokyo-24727-1@eventseye.impio-vault
+DESCRIPTION:BioPharma Expo is Japan's largest exhibition for biopharmaceuti
+ cal R&D and manufacturing technologies. The exhibition covers R&D\, manufa
+ cturing\, engineering technologies and contract manufacturing (CDMO/CMO)\\
+ nVenue: Tokyo International Exhibition Center (Tokyo Big Sight)\\nFrequenc
+ y: once a year\\nSource: https://www.eventseye.com/fairs/f-biopharma-expo-
+ tokyo-24727-1.html
+LOCATION:Tokyo\, Japan
+URL:https://www.eventseye.com/fairs/f-biopharma-expo-tokyo-24727-1.html
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:PHARMALAB EXPO - TOKYO — Tokyo\, Japan
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270703
+UID:f-pharmalab-expo-tokyo-21073-1@eventseye.impio-vault
+DESCRIPTION:PharmaLab Expo is an Asia's leading exhibition for drug discove
+ ry and pharma R&D technologies\, Life Science & Biotechnology Exhibition\\
+ nVenue: Tokyo International Exhibition Center (Tokyo Big Sight)\\nFrequenc
+ y: once a year\\nSource: https://www.eventseye.com/fairs/f-pharmalab-expo-
+ tokyo-21073-1.html
+LOCATION:Tokyo\, Japan
+URL:https://www.eventseye.com/fairs/f-pharmalab-expo-tokyo-21073-1.html
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:RAILWAY FORUM BERLIN — Berlin\, Germany
 DTSTART;VALUE=DATE:20270901
 DTEND;VALUE=DATE:20270903
@@ -3359,6 +3359,241 @@ DESCRIPTION:Solarplaza Seminar BESS brings together energy professionals to
 LOCATION:Porto\, Portugal
 URL:https://www.eventseye.com/fairs/f-solarplaza-seminar-bess-portugal-3483
  5-1.html
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:ATX MINNEAPOLIS — Minneapolis\, MN\, USA
+DTSTART;VALUE=DATE:20271027
+DTEND;VALUE=DATE:20271029
+UID:f-atx-minneapolis-27302-1@eventseye.impio-vault
+DESCRIPTION:The All-New Automation Resource. Conference & Exhibition. Disco
+ ver and collaborate on automation solutions that are revolutionizing the e
+ ntire production lifecycle — from design to production to market\\nVenue
+ : Minneapolis Convention Center\\nFrequency: once a year\\nSource: https:/
+ /www.eventseye.com/fairs/f-atx-minneapolis-27302-1.html
+LOCATION:Minneapolis\, MN\, USA
+URL:https://www.eventseye.com/fairs/f-atx-minneapolis-27302-1.html
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:AUTOMOTIVE WORLD CHINA — Shenzhen\, China
+DTSTART;VALUE=DATE:20271027
+DTEND;VALUE=DATE:20271030
+UID:f-automotive-world-china-30497-1@eventseye.impio-vault
+DESCRIPTION:Chinese International Automotive Industry Exhibition. Intellige
+ nt Vehicles\, NEV Drive Motor\, Power Battery & Motor Control\, Auto Engin
+ eering & Assembly Technology\, Smart Factory & Automation Technology\, New
+  Materials...\\nVenue: Shenzhen World Exhibition & Convention Center\\nFre
+ quency: once a year\\nSource: https://www.eventseye.com/fairs/f-automotive
+ -world-china-30497-1.html
+LOCATION:Shenzhen\, China
+URL:https://www.eventseye.com/fairs/f-automotive-world-china-30497-1.html
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:BIG DATA & AI WORLD - MADRID — Madrid\, Spain
+DTSTART;VALUE=DATE:20271027
+DTEND;VALUE=DATE:20271029
+UID:f-big-data-ai-world-madrid-31343-1@eventseye.impio-vault
+DESCRIPTION:Big Data & AI International Conference. Engage with thousands o
+ f experts in technology\, data science\, and AI innovation. Explore unpara
+ lleled opportunities to propel your business into a new era of intelligenc
+ e\\nVenue: Ifema - Parque Ferial Juan Carlos I\\nFrequency: once a year\\n
+ Source: https://www.eventseye.com/fairs/f-big-data-ai-world-madrid-31343-1
+ .html
+LOCATION:Madrid\, Spain
+URL:https://www.eventseye.com/fairs/f-big-data-ai-world-madrid-31343-1.html
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:EV JAPAN - NAGOYA — Nagoya\, Japan
+DTSTART;VALUE=DATE:20271027
+DTEND;VALUE=DATE:20271030
+UID:f-ev-japan-nagoya-31511-1@eventseye.impio-vault
+DESCRIPTION:EV JAPAN gathers all kinds of technologies for EVs\, HVs and FC
+ Vs\; Motors\, Inverters\, Rechargeable Batteries\, Chargers\, etc. Automot
+ ive OEMs and Tier 1 suppliers visit the exhibition to find suppliers and p
+ artners\\nVenue: Nagoya International Exhibition Hall (Port Messe Nagoya)\
+ \nFrequency: once a year\\nSource: https://www.eventseye.com/fairs/f-ev-ja
+ pan-nagoya-31511-1.html
+LOCATION:Nagoya\, Japan
+URL:https://www.eventseye.com/fairs/f-ev-japan-nagoya-31511-1.html
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:NEPCON ASIA — Shenzhen\, China
+DTSTART;VALUE=DATE:20271027
+DTEND;VALUE=DATE:20271030
+UID:f-nepcon-asia-30501-1@eventseye.impio-vault
+DESCRIPTION:NEPCON ASIA gathers Asia electronics manufacturers of all types
+ \, to showcase comprehensive advanced cross-industry production solutions 
+ such as PCBA\, smart factory\, semiconductor packaging and testing\, displ
+ ay technology\, automobile manufacturing etc.\\nVenue: Shenzhen World Exhi
+ bition & Convention Center\\nFrequency: once a year\\nSource: https://www.
+ eventseye.com/fairs/f-nepcon-asia-30501-1.html
+LOCATION:Shenzhen\, China
+URL:https://www.eventseye.com/fairs/f-nepcon-asia-30501-1.html
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:PLASTIC JAPAN - HIGH-PERFORMANCE PLASTICS EXPO - TOKYO — Chiba\, 
+ Japan
+DTSTART;VALUE=DATE:20271027
+DTEND;VALUE=DATE:20271030
+UID:f-plastic-japan-high-performance-plastics-expo-tokyo-17020-1@eventseye.impio-vault
+DESCRIPTION:The world's largest exhibition showcasing cutting-edge material
+  technologies such as functional films\, plastics\, cellulose\, carbon fib
+ er composites\, metals\, and ceramics. ​\\nVenue: Makuhari Messe - Nippo
+ n Convention Center\\nFrequency: once a year\\nSource: https://www.eventse
+ ye.com/fairs/f-plastic-japan-high-performance-plastics-expo-tokyo-17020-1.
+ html
+LOCATION:Chiba\, Japan
+URL:https://www.eventseye.com/fairs/f-plastic-japan-high-performance-plasti
+ cs-expo-tokyo-17020-1.html
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:S-FACTORY EXPO SHENZHEN — Shenzhen\, China
+DTSTART;VALUE=DATE:20271027
+DTEND;VALUE=DATE:20271030
+UID:f-s-factory-expo-shenzhen-30500-1@eventseye.impio-vault
+DESCRIPTION:Smart Factory & Automation Technology Expo is dedicated to elec
+ tronic manufacturing automation assembly solutions. Machine vision\, Inter
+ net of Things & big data\, industrial software\, industrial robot\, system
+  integration\, intelligent storage & logistics\\nVenue: Shenzhen World Exh
+ ibition & Convention Center\\nFrequency: once a year\\nSource: https://www
+ .eventseye.com/fairs/f-s-factory-expo-shenzhen-30500-1.html
+LOCATION:Shenzhen\, China
+URL:https://www.eventseye.com/fairs/f-s-factory-expo-shenzhen-30500-1.html
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:AES CONVENTION — Nashville\, TN\, USA
+DTSTART;VALUE=DATE:20271028
+DTEND;VALUE=DATE:20271031
+UID:f-aes-convention-35-1@eventseye.impio-vault
+DESCRIPTION:International Audio Congress and Trade Fair. The largest gather
+ ings of audio professionals in the world\, AES Conventions are held annual
+ ly in both the United States and Europe\\nVenue: Gaylord Opryland Conventi
+ on Center\\nFrequency: once a year\\nSource: https://www.eventseye.com/fai
+ rs/f-aes-convention-35-1.html
+LOCATION:Nashville\, TN\, USA
+URL:https://www.eventseye.com/fairs/f-aes-convention-35-1.html
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:PV MODULETECH EUROPE — Malaga\, Spain
+DTSTART;VALUE=DATE:20271102
+DTEND;VALUE=DATE:20271104
+UID:f-pv-moduletech-europe-32902-1@eventseye.impio-vault
+DESCRIPTION:PV ModuleTech Europe is a conference dedicated to the U.S. util
+ ity scale solar sector. The event will gather the key stakeholders from so
+ lar developers\, solar asset owners and investors\, PV manufacturing\, pol
+ icy-making...\\nVenue: NH Malaga\\nFrequency: once a year\\nSource: https:
+ //www.eventseye.com/fairs/f-pv-moduletech-europe-32902-1.html
+LOCATION:Malaga\, Spain
+URL:https://www.eventseye.com/fairs/f-pv-moduletech-europe-32902-1.html
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:ADVANCED ENGINEERING - BIRMINGHAM — Birmingham\, UK - United King
+ dom
+DTSTART;VALUE=DATE:20271103
+DTEND;VALUE=DATE:20271105
+UID:f-advanced-engineering-birmingham-23923-1@eventseye.impio-vault
+DESCRIPTION:International Exhibition for advanced engineering professionals
+  involved in aero engineering design\, development\, testing\, production\
+ , assembly and inspection\\nVenue: National Exhibition Centre\\nFrequency:
+  once a year\\nSource: https://www.eventseye.com/fairs/f-advanced-engineer
+ ing-birmingham-23923-1.html
+LOCATION:Birmingham\, UK - United Kingdom
+URL:https://www.eventseye.com/fairs/f-advanced-engineering-birmingham-23923
+ -1.html
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:EURADH — Toulouse\, France
+DTSTART;VALUE=DATE:20271103
+DTEND;VALUE=DATE:20271106
+UID:f-euradh-26016-1@eventseye.impio-vault
+DESCRIPTION:European Adhesion conference. This international event covers a
+ ll aspects of adhesion and adhesive bonding with the focus is on sustainab
+ ility\, durability and industrial applications\\nVenue: Espaces Vanel\\nFr
+ equency: every 2 years\\nSource: https://www.eventseye.com/fairs/f-euradh-
+ 26016-1.html
+LOCATION:Toulouse\, France
+URL:https://www.eventseye.com/fairs/f-euradh-26016-1.html
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:KHIMIA - CHEMISTRY — Moscow\, Russia
+DTSTART;VALUE=DATE:20271108
+DTEND;VALUE=DATE:20271112
+UID:f-khimia-chemistry-1661-1@eventseye.impio-vault
+DESCRIPTION:International Exhibition of Chemistry. Khimia is a meeting plac
+ e for chemical manufacturers\, service providers\, suppliers of the latest
+  equipment\, materials and technologies\, and consumers from all over the 
+ world\\nVenue: Timiryazev Engineering Center\\nFrequency: once a year\\nSo
+ urce: https://www.eventseye.com/fairs/f-khimia-chemistry-1661-1.html
+LOCATION:Moscow\, Russia
+URL:https://www.eventseye.com/fairs/f-khimia-chemistry-1661-1.html
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:BIG DATA & AI WORLD - PARIS — Paris\, France
+DTSTART;VALUE=DATE:20271109
+DTEND;VALUE=DATE:20271111
+UID:f-big-data-ai-world-paris-31347-1@eventseye.impio-vault
+DESCRIPTION:Big Data & AI International Conference. Engage with thousands o
+ f experts in technology\, data science\, and AI innovation. Explore unpara
+ lleled opportunities to propel your business into a new era of intelligenc
+ e\\nVenue: Paris Expo Porte de Versailles\\nFrequency: once a year\\nSourc
+ e: https://www.eventseye.com/fairs/f-big-data-ai-world-paris-31347-1.html
+LOCATION:Paris\, France
+URL:https://www.eventseye.com/fairs/f-big-data-ai-world-paris-31347-1.html
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:SYDNEY TECH EXPO — Sydney\, Australia
+DTSTART;VALUE=DATE:20271109
+DTEND;VALUE=DATE:20271111
+UID:f-sydney-tech-expo-34670-1@eventseye.impio-vault
+DESCRIPTION:Sydney Tech Expo is the largest B2B tech expo in Australia. An 
+ huge programme of conferences and workshops featuring world-class speakers
+  will bring together a high-quality audience of enterprise buyers\, decisi
+ on-makers and tech leaders\\nVenue: ICC Sydney - International Convention 
+ Centre Sydney\\nFrequency: once a year\\nSource: https://www.eventseye.com
+ /fairs/f-sydney-tech-expo-34670-1.html
+LOCATION:Sydney\, Australia
+URL:https://www.eventseye.com/fairs/f-sydney-tech-expo-34670-1.html
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:AMI PLASTICS WORLD EXPO - NORTH AMERICA — Cleveland\, OH\, USA
+DTSTART;VALUE=DATE:20271110
+DTEND;VALUE=DATE:20271112
+UID:f-ami-plastics-world-expo-north-america-34595-1@eventseye.impio-vault
+DESCRIPTION:AMI Plastics World Expos is a must for North American plastics 
+ professionals. Network\, learn\, and discover innovations. Explore the ent
+ ire plastics supply chain\, gain expert insights\, and see cutting-edge ex
+ hibits\\nVenue: Huntington Convention Center of Cleveland\\nFrequency: onc
+ e a year\\nSource: https://www.eventseye.com/fairs/f-ami-plastics-world-ex
+ po-north-america-34595-1.html
+LOCATION:Cleveland\, OH\, USA
+URL:https://www.eventseye.com/fairs/f-ami-plastics-world-expo-north-america
+ -34595-1.html
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:BIOMANUFACTURING WORLD SUMMIT — Carlsbad\, CA\, USA
+DTSTART;VALUE=DATE:20271110
+DTEND;VALUE=DATE:20271113
+UID:f-biomanufacturing-world-summit-22662-1@eventseye.impio-vault
+DESCRIPTION:Yearly Biomanufacturing World Summit. The Biomanufacturing Worl
+ d Summit is a networking event that brings together top leading biopharmac
+ eutical companies for conferences and One-on-one meetings with executives 
+ from leading global organizations\\nVenue: Omni La Costa Resort & Spa\\nFr
+ equency: once a year\\nSource: https://www.eventseye.com/fairs/f-biomanufa
+ cturing-world-summit-22662-1.html
+LOCATION:Carlsbad\, CA\, USA
+URL:https://www.eventseye.com/fairs/f-biomanufacturing-world-summit-22662-1
+ .html
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:COMPAMED — Dusseldorf\, Germany
+DTSTART;VALUE=DATE:20271115
+DTEND;VALUE=DATE:20271119
+UID:f-compamed-4236-1@eventseye.impio-vault
+DESCRIPTION:International trade show for the medical supplier industry and 
+ product development. Components\, parts and materials for the medical indu
+ stry\\nVenue: Düsseldorf Exhibition Centre\\nFrequency: once a year\\nSou
+ rce: https://www.eventseye.com/fairs/f-compamed-4236-1.html
+LOCATION:Dusseldorf\, Germany
+URL:https://www.eventseye.com/fairs/f-compamed-4236-1.html
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:METEOROLOGICAL TECHNOLOGY WORLD EXPO - EUROPE — Amsterdam\, Nethe
@@ -3860,6 +4095,19 @@ LOCATION:Zurich\, Switzerland
 URL:https://www.eventseye.com/fairs/f-all-about-automation-21288-1.html
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:EURO DEFENCE EXPO — Essen\, Germany
+DTSTART;VALUE=DATE:20280919
+DTEND;VALUE=DATE:20280923
+UID:f-euro-defence-expo-32976-1@eventseye.impio-vault
+DESCRIPTION:The two parallel shows\, EURO DEFENCE EXPO (EUDEX) and SECURITY
+  ESSEN will create a new platform that integrates civil and military secur
+ ity technologies and involves all relevant partners\\nVenue: Messe Essen\\
+ nFrequency: every 2 years\\nSource: https://www.eventseye.com/fairs/f-euro
+ -defence-expo-32976-1.html
+LOCATION:Essen\, Germany
+URL:https://www.eventseye.com/fairs/f-euro-defence-expo-32976-1.html
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:ITS WORLD CONGRESS & EXHIBITION — Orlando\, FL\, USA
 DTSTART;VALUE=DATE:20281008
 DTEND;VALUE=DATE:20281013
@@ -3873,240 +4121,5 @@ DESCRIPTION:ITS World Congress is the global event that brings together wor
 LOCATION:Orlando\, FL\, USA
 URL:https://www.eventseye.com/fairs/f-its-world-congress-exhibition-12062-1
  .html
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:ATX MINNEAPOLIS — Minneapolis\, MN\, USA
-DTSTART;VALUE=DATE:20271027
-DTEND;VALUE=DATE:20271029
-UID:f-atx-minneapolis-27302-1@eventseye.impio-vault
-DESCRIPTION:The All-New Automation Resource. Conference & Exhibition. Disco
- ver and collaborate on automation solutions that are revolutionizing the e
- ntire production lifecycle — from design to production to market\\nVenue
- : Minneapolis Convention Center\\nFrequency: once a year\\nSource: https:/
- /www.eventseye.com/fairs/f-atx-minneapolis-27302-1.html
-LOCATION:Minneapolis\, MN\, USA
-URL:https://www.eventseye.com/fairs/f-atx-minneapolis-27302-1.html
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:AUTOMOTIVE WORLD CHINA — Shenzhen\, China
-DTSTART;VALUE=DATE:20271027
-DTEND;VALUE=DATE:20271030
-UID:f-automotive-world-china-30497-1@eventseye.impio-vault
-DESCRIPTION:Chinese International Automotive Industry Exhibition. Intellige
- nt Vehicles\, NEV Drive Motor\, Power Battery & Motor Control\, Auto Engin
- eering & Assembly Technology\, Smart Factory & Automation Technology\, New
-  Materials...\\nVenue: Shenzhen World Exhibition & Convention Center\\nFre
- quency: once a year\\nSource: https://www.eventseye.com/fairs/f-automotive
- -world-china-30497-1.html
-LOCATION:Shenzhen\, China
-URL:https://www.eventseye.com/fairs/f-automotive-world-china-30497-1.html
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:BIG DATA & AI WORLD - MADRID — Madrid\, Spain
-DTSTART;VALUE=DATE:20271027
-DTEND;VALUE=DATE:20271029
-UID:f-big-data-ai-world-madrid-31343-1@eventseye.impio-vault
-DESCRIPTION:Big Data & AI International Conference. Engage with thousands o
- f experts in technology\, data science\, and AI innovation. Explore unpara
- lleled opportunities to propel your business into a new era of intelligenc
- e\\nVenue: Ifema - Parque Ferial Juan Carlos I\\nFrequency: once a year\\n
- Source: https://www.eventseye.com/fairs/f-big-data-ai-world-madrid-31343-1
- .html
-LOCATION:Madrid\, Spain
-URL:https://www.eventseye.com/fairs/f-big-data-ai-world-madrid-31343-1.html
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:EV JAPAN - NAGOYA — Nagoya\, Japan
-DTSTART;VALUE=DATE:20271027
-DTEND;VALUE=DATE:20271030
-UID:f-ev-japan-nagoya-31511-1@eventseye.impio-vault
-DESCRIPTION:EV JAPAN gathers all kinds of technologies for EVs\, HVs and FC
- Vs\; Motors\, Inverters\, Rechargeable Batteries\, Chargers\, etc. Automot
- ive OEMs and Tier 1 suppliers visit the exhibition to find suppliers and p
- artners\\nVenue: Nagoya International Exhibition Hall (Port Messe Nagoya)\
- \nFrequency: once a year\\nSource: https://www.eventseye.com/fairs/f-ev-ja
- pan-nagoya-31511-1.html
-LOCATION:Nagoya\, Japan
-URL:https://www.eventseye.com/fairs/f-ev-japan-nagoya-31511-1.html
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:NEPCON ASIA — Shenzhen\, China
-DTSTART;VALUE=DATE:20271027
-DTEND;VALUE=DATE:20271030
-UID:f-nepcon-asia-30501-1@eventseye.impio-vault
-DESCRIPTION:NEPCON ASIA gathers Asia electronics manufacturers of all types
- \, to showcase comprehensive advanced cross-industry production solutions 
- such as PCBA\, smart factory\, semiconductor packaging and testing\, displ
- ay technology\, automobile manufacturing etc.\\nVenue: Shenzhen World Exhi
- bition & Convention Center\\nFrequency: once a year\\nSource: https://www.
- eventseye.com/fairs/f-nepcon-asia-30501-1.html
-LOCATION:Shenzhen\, China
-URL:https://www.eventseye.com/fairs/f-nepcon-asia-30501-1.html
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:PLASTIC JAPAN - HIGH-PERFORMANCE PLASTICS EXPO - TOKYO — Chiba\, 
- Japan
-DTSTART;VALUE=DATE:20271027
-DTEND;VALUE=DATE:20271030
-UID:f-plastic-japan-high-performance-plastics-expo-tokyo-17020-1@eventseye.impio-vault
-DESCRIPTION:The world's largest exhibition showcasing cutting-edge material
-  technologies such as functional films\, plastics\, cellulose\, carbon fib
- er composites\, metals\, and ceramics. ​\\nVenue: Makuhari Messe - Nippo
- n Convention Center\\nFrequency: once a year\\nSource: https://www.eventse
- ye.com/fairs/f-plastic-japan-high-performance-plastics-expo-tokyo-17020-1.
- html
-LOCATION:Chiba\, Japan
-URL:https://www.eventseye.com/fairs/f-plastic-japan-high-performance-plasti
- cs-expo-tokyo-17020-1.html
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:S-FACTORY EXPO SHENZHEN — Shenzhen\, China
-DTSTART;VALUE=DATE:20271027
-DTEND;VALUE=DATE:20271030
-UID:f-s-factory-expo-shenzhen-30500-1@eventseye.impio-vault
-DESCRIPTION:Smart Factory & Automation Technology Expo is dedicated to elec
- tronic manufacturing automation assembly solutions. Machine vision\, Inter
- net of Things & big data\, industrial software\, industrial robot\, system
-  integration\, intelligent storage & logistics\\nVenue: Shenzhen World Exh
- ibition & Convention Center\\nFrequency: once a year\\nSource: https://www
- .eventseye.com/fairs/f-s-factory-expo-shenzhen-30500-1.html
-LOCATION:Shenzhen\, China
-URL:https://www.eventseye.com/fairs/f-s-factory-expo-shenzhen-30500-1.html
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:AES CONVENTION — Nashville\, TN\, USA
-DTSTART;VALUE=DATE:20271028
-DTEND;VALUE=DATE:20271031
-UID:f-aes-convention-35-1@eventseye.impio-vault
-DESCRIPTION:International Audio Congress and Trade Fair. The largest gather
- ings of audio professionals in the world\, AES Conventions are held annual
- ly in both the United States and Europe\\nVenue: Gaylord Opryland Conventi
- on Center\\nFrequency: once a year\\nSource: https://www.eventseye.com/fai
- rs/f-aes-convention-35-1.html
-LOCATION:Nashville\, TN\, USA
-URL:https://www.eventseye.com/fairs/f-aes-convention-35-1.html
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:PV MODULETECH EUROPE — Malaga\, Spain
-DTSTART;VALUE=DATE:20271102
-DTEND;VALUE=DATE:20271104
-UID:f-pv-moduletech-europe-32902-1@eventseye.impio-vault
-DESCRIPTION:PV ModuleTech Europe is a conference dedicated to the U.S. util
- ity scale solar sector. The event will gather the key stakeholders from so
- lar developers\, solar asset owners and investors\, PV manufacturing\, pol
- icy-making...\\nVenue: NH Malaga\\nFrequency: once a year\\nSource: https:
- //www.eventseye.com/fairs/f-pv-moduletech-europe-32902-1.html
-LOCATION:Malaga\, Spain
-URL:https://www.eventseye.com/fairs/f-pv-moduletech-europe-32902-1.html
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:ADVANCED ENGINEERING - BIRMINGHAM — Birmingham\, UK - United King
- dom
-DTSTART;VALUE=DATE:20271103
-DTEND;VALUE=DATE:20271105
-UID:f-advanced-engineering-birmingham-23923-1@eventseye.impio-vault
-DESCRIPTION:International Exhibition for advanced engineering professionals
-  involved in aero engineering design\, development\, testing\, production\
- , assembly and inspection\\nVenue: National Exhibition Centre\\nFrequency:
-  once a year\\nSource: https://www.eventseye.com/fairs/f-advanced-engineer
- ing-birmingham-23923-1.html
-LOCATION:Birmingham\, UK - United Kingdom
-URL:https://www.eventseye.com/fairs/f-advanced-engineering-birmingham-23923
- -1.html
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:EURADH — Toulouse\, France
-DTSTART;VALUE=DATE:20271103
-DTEND;VALUE=DATE:20271106
-UID:f-euradh-26016-1@eventseye.impio-vault
-DESCRIPTION:European Adhesion conference. This international event covers a
- ll aspects of adhesion and adhesive bonding with the focus is on sustainab
- ility\, durability and industrial applications\\nVenue: Espaces Vanel\\nFr
- equency: every 2 years\\nSource: https://www.eventseye.com/fairs/f-euradh-
- 26016-1.html
-LOCATION:Toulouse\, France
-URL:https://www.eventseye.com/fairs/f-euradh-26016-1.html
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:KHIMIA - CHEMISTRY — Moscow\, Russia
-DTSTART;VALUE=DATE:20271108
-DTEND;VALUE=DATE:20271112
-UID:f-khimia-chemistry-1661-1@eventseye.impio-vault
-DESCRIPTION:International Exhibition of Chemistry. Khimia is a meeting plac
- e for chemical manufacturers\, service providers\, suppliers of the latest
-  equipment\, materials and technologies\, and consumers from all over the 
- world\\nVenue: Timiryazev Engineering Center\\nFrequency: once a year\\nSo
- urce: https://www.eventseye.com/fairs/f-khimia-chemistry-1661-1.html
-LOCATION:Moscow\, Russia
-URL:https://www.eventseye.com/fairs/f-khimia-chemistry-1661-1.html
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:BIG DATA & AI WORLD - PARIS — Paris\, France
-DTSTART;VALUE=DATE:20271109
-DTEND;VALUE=DATE:20271111
-UID:f-big-data-ai-world-paris-31347-1@eventseye.impio-vault
-DESCRIPTION:Big Data & AI International Conference. Engage with thousands o
- f experts in technology\, data science\, and AI innovation. Explore unpara
- lleled opportunities to propel your business into a new era of intelligenc
- e\\nVenue: Paris Expo Porte de Versailles\\nFrequency: once a year\\nSourc
- e: https://www.eventseye.com/fairs/f-big-data-ai-world-paris-31347-1.html
-LOCATION:Paris\, France
-URL:https://www.eventseye.com/fairs/f-big-data-ai-world-paris-31347-1.html
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:SYDNEY TECH EXPO — Sydney\, Australia
-DTSTART;VALUE=DATE:20271109
-DTEND;VALUE=DATE:20271111
-UID:f-sydney-tech-expo-34670-1@eventseye.impio-vault
-DESCRIPTION:Sydney Tech Expo is the largest B2B tech expo in Australia. An 
- huge programme of conferences and workshops featuring world-class speakers
-  will bring together a high-quality audience of enterprise buyers\, decisi
- on-makers and tech leaders\\nVenue: ICC Sydney - International Convention 
- Centre Sydney\\nFrequency: once a year\\nSource: https://www.eventseye.com
- /fairs/f-sydney-tech-expo-34670-1.html
-LOCATION:Sydney\, Australia
-URL:https://www.eventseye.com/fairs/f-sydney-tech-expo-34670-1.html
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:AMI PLASTICS WORLD EXPO - NORTH AMERICA — Cleveland\, OH\, USA
-DTSTART;VALUE=DATE:20271110
-DTEND;VALUE=DATE:20271112
-UID:f-ami-plastics-world-expo-north-america-34595-1@eventseye.impio-vault
-DESCRIPTION:AMI Plastics World Expos is a must for North American plastics 
- professionals. Network\, learn\, and discover innovations. Explore the ent
- ire plastics supply chain\, gain expert insights\, and see cutting-edge ex
- hibits\\nVenue: Huntington Convention Center of Cleveland\\nFrequency: onc
- e a year\\nSource: https://www.eventseye.com/fairs/f-ami-plastics-world-ex
- po-north-america-34595-1.html
-LOCATION:Cleveland\, OH\, USA
-URL:https://www.eventseye.com/fairs/f-ami-plastics-world-expo-north-america
- -34595-1.html
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:BIOMANUFACTURING WORLD SUMMIT — Carlsbad\, CA\, USA
-DTSTART;VALUE=DATE:20271110
-DTEND;VALUE=DATE:20271113
-UID:f-biomanufacturing-world-summit-22662-1@eventseye.impio-vault
-DESCRIPTION:Yearly Biomanufacturing World Summit. The Biomanufacturing Worl
- d Summit is a networking event that brings together top leading biopharmac
- eutical companies for conferences and One-on-one meetings with executives 
- from leading global organizations\\nVenue: Omni La Costa Resort & Spa\\nFr
- equency: once a year\\nSource: https://www.eventseye.com/fairs/f-biomanufa
- cturing-world-summit-22662-1.html
-LOCATION:Carlsbad\, CA\, USA
-URL:https://www.eventseye.com/fairs/f-biomanufacturing-world-summit-22662-1
- .html
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:COMPAMED — Dusseldorf\, Germany
-DTSTART;VALUE=DATE:20271115
-DTEND;VALUE=DATE:20271119
-UID:f-compamed-4236-1@eventseye.impio-vault
-DESCRIPTION:International trade show for the medical supplier industry and 
- product development. Components\, parts and materials for the medical indu
- stry\\nVenue: Düsseldorf Exhibition Centre\\nFrequency: once a year\\nSou
- rce: https://www.eventseye.com/fairs/f-compamed-4236-1.html
-LOCATION:Dusseldorf\, Germany
-URL:https://www.eventseye.com/fairs/f-compamed-4236-1.html
 END:VEVENT
 END:VCALENDAR

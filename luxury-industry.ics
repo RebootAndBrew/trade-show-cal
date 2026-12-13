@@ -34,20 +34,6 @@ URL:https://www.eventseye.com/fairs/f-luxury-bridal-expo-marriott-hotel-o-h
  are-23992-1.html
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:ILTM - INTERNATIONAL LUXURY TRAVEL MARKET — Cannes\, France
-DTSTART;VALUE=DATE:20261130
-DTEND;VALUE=DATE:20261204
-UID:f-iltm-international-luxury-travel-market-8580-1@eventseye.impio-vault
-DESCRIPTION:International Luxury Travel Market. The flagship of the ILTM Co
- llection\, Cannes is the end-of-year show that everyone in the luxury trav
- el industry wants to be at\\nVenue: Palais des Festivals de Cannes\\nFrequ
- ency: once a year\\nSource: https://www.eventseye.com/fairs/f-iltm-interna
- tional-luxury-travel-market-8580-1.html
-LOCATION:Cannes\, France
-URL:https://www.eventseye.com/fairs/f-iltm-international-luxury-travel-mark
- et-8580-1.html
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:CSI - CRUISE SHIP INTERIORS - EUROPE — Hamburg\, Germany
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261204
@@ -787,6 +773,20 @@ DESCRIPTION:The one to one Meeting Exhibition of Solutions\, Service\, Prod
 LOCATION:Cannes\, France
 URL:https://www.eventseye.com/fairs/f-hotel-restaurant-meetings-32807-1.htm
  l
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:INTERIOR & EXTERIOR DESIGN MEETINGS — Cannes\, France
+DTSTART;VALUE=DATE:20270323
+DTEND;VALUE=DATE:20270326
+UID:f-interior-exterior-design-meetings-32805-1@eventseye.impio-vault
+DESCRIPTION:The one to one Meetings Exhibition of Solutions\, Products\, Ma
+ terials\, Decorative Objects And Furniture for Design\, Renovation and Dec
+ oration of all your Luxury and ultra-Luxury Projects\\nVenue: Palais des F
+ estivals de Cannes\\nFrequency: once a year\\nSource: https://www.eventsey
+ e.com/fairs/f-interior-exterior-design-meetings-32805-1.html
+LOCATION:Cannes\, France
+URL:https://www.eventseye.com/fairs/f-interior-exterior-design-meetings-328
+ 05-1.html
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:CIBS - CHINA INTERNATIONAL BOAT SHOW — Shanghai\, China
@@ -1857,5 +1857,19 @@ DESCRIPTION:Qatar International Boat Show. Join this event as to explore th
  entseye.com/fairs/f-qatar-boat-show-22572-1.html
 LOCATION:Doha\, Qatar
 URL:https://www.eventseye.com/fairs/f-qatar-boat-show-22572-1.html
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:ILTM - INTERNATIONAL LUXURY TRAVEL MARKET — Cannes\, France
+DTSTART;VALUE=DATE:20271129
+DTEND;VALUE=DATE:20271203
+UID:f-iltm-international-luxury-travel-market-8580-1@eventseye.impio-vault
+DESCRIPTION:International Luxury Travel Market. The flagship of the ILTM Co
+ llection\, Cannes is the end-of-year show that everyone in the luxury trav
+ el industry wants to be at\\nVenue: Palais des Festivals de Cannes\\nFrequ
+ ency: once a year\\nSource: https://www.eventseye.com/fairs/f-iltm-interna
+ tional-luxury-travel-market-8580-1.html
+LOCATION:Cannes\, France
+URL:https://www.eventseye.com/fairs/f-iltm-international-luxury-travel-mark
+ et-8580-1.html
 END:VEVENT
 END:VCALENDAR

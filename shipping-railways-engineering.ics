@@ -97,31 +97,6 @@ URL:https://www.eventseye.com/fairs/f-malaysia-international-maritime-expo-
  (mimex)-23023-1.html
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:INDO DEFENCE EXPO & FORUM — Jakarta\, Indonesia
-DTSTART;VALUE=DATE:20261118
-DTEND;VALUE=DATE:20261122
-UID:f-indo-defence-expo-forum-9091-1@eventseye.impio-vault
-DESCRIPTION:Indo Defence Expo & Forum is Indonesia’s leading internationa
- l exhibition and strategic forum for the tri-service defence\, aerospace\,
-  maritime\, and security industries\\nVenue: Jakarta International Expo (J
- IExpo)\\nFrequency: every 2 years\\nSource: https://www.eventseye.com/fair
- s/f-indo-defence-expo-forum-9091-1.html
-LOCATION:Jakarta\, Indonesia
-URL:https://www.eventseye.com/fairs/f-indo-defence-expo-forum-9091-1.html
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:INDO MARINE — Jakarta\, Indonesia
-DTSTART;VALUE=DATE:20261118
-DTEND;VALUE=DATE:20261122
-UID:f-indo-marine-16730-1@eventseye.impio-vault
-DESCRIPTION:Indonesia's Marine and Port Technology\, Shipping Logistics and
-  Security Industry Expo & Forum\\nVenue: Jakarta International Expo (JIExp
- o)\\nFrequency: every 2 years\\nSource: https://www.eventseye.com/fairs/f-
- indo-marine-16730-1.html
-LOCATION:Jakarta\, Indonesia
-URL:https://www.eventseye.com/fairs/f-indo-marine-16730-1.html
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:OSEA - OFFSHORE ENERGY WEEK — Singapore\, Singapore
 DTSTART;VALUE=DATE:20261124
 DTEND;VALUE=DATE:20261127
@@ -145,21 +120,6 @@ DESCRIPTION:International Naval & Maritime Exhibition and Congress for Lati
  ears\\nSource: https://www.eventseye.com/fairs/f-exponaval-902-1.html
 LOCATION:Valparaiso\, Chile
 URL:https://www.eventseye.com/fairs/f-exponaval-902-1.html
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:PROPULSION & FUTURE FUELS CONFERENCE — Hamburg\, Germany
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261204
-UID:f-propulsion-future-fuels-conference-17702-1@eventseye.impio-vault
-DESCRIPTION:The longest-running technical conference in the maritime sector
- \, providing senior executives with a meeting place to learn\, discuss\, a
- nd share knowledge of the latest developments in efficient propulsion tech
- nology and low flashpoint\, low carbon fuels\\nVenue: Empire Riverside Hot
- el\, Hamburg\\nFrequency: once a year\\nSource: https://www.eventseye.com/
- fairs/f-propulsion-future-fuels-conference-17702-1.html
-LOCATION:Hamburg\, Germany
-URL:https://www.eventseye.com/fairs/f-propulsion-future-fuels-conference-17
- 702-1.html
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:CSI - CRUISE SHIP INTERIORS - EUROPE — Hamburg\, Germany
@@ -189,6 +149,21 @@ DESCRIPTION:International Commercial Marine Trade Show in North America. In
 LOCATION:New Orleans\, LA\, USA
 URL:https://www.eventseye.com/fairs/f-international-workboat-show-4344-1.ht
  ml
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:PROPULSION & FUTURE FUELS CONFERENCE — Hamburg\, Germany
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261211
+UID:f-propulsion-future-fuels-conference-17702-1@eventseye.impio-vault
+DESCRIPTION:The longest-running technical conference in the maritime sector
+ \, providing senior executives with a meeting place to learn\, discuss\, a
+ nd share knowledge of the latest developments in efficient propulsion tech
+ nology and low flashpoint\, low carbon fuels\\nVenue: Empire Riverside Hot
+ el\, Hamburg\\nFrequency: once a year\\nSource: https://www.eventseye.com/
+ fairs/f-propulsion-future-fuels-conference-17702-1.html
+LOCATION:Hamburg\, Germany
+URL:https://www.eventseye.com/fairs/f-propulsion-future-fuels-conference-17
+ 702-1.html
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:SEATRADE MARITIME QATAR — Doha\, Qatar
@@ -684,6 +659,19 @@ LOCATION:Shanghai\, China
 URL:https://www.eventseye.com/fairs/f-intermodal-asia-12396-1.html
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:NGVS CHINA — Beijing\, China
+DTSTART;VALUE=DATE:20270422
+DTEND;VALUE=DATE:20270425
+UID:f-ngvs-china-30214-1@eventseye.impio-vault
+DESCRIPTION:China International Natural Gas Vehicle and Ship Refueling Stat
+ ion Equipment Exhibition and Forum. For optimizing the transportation ener
+ gy structure\, promote the application of clean energy in transportation\\
+ nVenue: China International Exhibition Centre (CIEC)\\nFrequency: once a y
+ ear\\nSource: https://www.eventseye.com/fairs/f-ngvs-china-30214-1.html
+LOCATION:Beijing\, China
+URL:https://www.eventseye.com/fairs/f-ngvs-china-30214-1.html
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:GLOBAL FOUNDRY SOURCING CONFERENCE - SHANGHAI — Shanghai\, China
 DTSTART;VALUE=DATE:20270423
 DTEND;VALUE=DATE:20270424
@@ -804,6 +792,31 @@ DESCRIPTION:International Trade Show for Maritime Transport of Non-Containe
  f-breakbulk-europe-28720-1.html
 LOCATION:Rotterdam\, Netherlands
 URL:https://www.eventseye.com/fairs/f-breakbulk-europe-28720-1.html
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:INDO DEFENCE EXPO & FORUM — Tangerang\, Indonesia
+DTSTART;VALUE=DATE:20270512
+DTEND;VALUE=DATE:20270516
+UID:f-indo-defence-expo-forum-9091-1@eventseye.impio-vault
+DESCRIPTION:Indo Defence Expo & Forum is Indonesia’s leading internationa
+ l exhibition and strategic forum for the tri-service defence\, aerospace\,
+  maritime\, and security industries\\nVenue: NICE - Nusantara Internationa
+ l Convention Exhibition\\nFrequency: once a year\\nSource: https://www.eve
+ ntseye.com/fairs/f-indo-defence-expo-forum-9091-1.html
+LOCATION:Tangerang\, Indonesia
+URL:https://www.eventseye.com/fairs/f-indo-defence-expo-forum-9091-1.html
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:INDO MARINE — Tangerang\, Indonesia
+DTSTART;VALUE=DATE:20270512
+DTEND;VALUE=DATE:20270516
+UID:f-indo-marine-16730-1@eventseye.impio-vault
+DESCRIPTION:Indonesia's Marine and Port Technology\, Shipping Logistics and
+  Security Industry Expo & Forum\\nVenue: NICE - Nusantara International Co
+ nvention Exhibition\\nFrequency: once a year\\nSource: https://www.eventse
+ ye.com/fairs/f-indo-marine-16730-1.html
+LOCATION:Tangerang\, Indonesia
+URL:https://www.eventseye.com/fairs/f-indo-marine-16730-1.html
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:SEAWORK ASIA — Shanghai\, China
@@ -1150,6 +1163,18 @@ DESCRIPTION:IMDEC - International Maritime Defence Exhibition & Conference
 LOCATION:Accra\, Ghana
 URL:https://www.eventseye.com/fairs/f-imdec-international-maritime-defence-
  exhibition-conference-32629-1.html
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:SEYCHELLES MARITIME WEEK — Victoria\, Seychelles
+DTSTART;VALUE=DATE:20280926
+DTEND;VALUE=DATE:20280929
+UID:f-seychelles-maritime-week-31638-1@eventseye.impio-vault
+DESCRIPTION:Seychelles Maritime Week is the largest maritime transport even
+ t in the Indian Ocean region taking place this year in Seychelles\\nVenue:
+  Savoy Seychelles Resort & Spa\\nFrequency: every 4 years\\nSource: https:
+ //www.eventseye.com/fairs/f-seychelles-maritime-week-31638-1.html
+LOCATION:Victoria\, Seychelles
+URL:https://www.eventseye.com/fairs/f-seychelles-maritime-week-31638-1.html
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:MOBILITY TECH ASIA - BANGKOK — Bangkok\, Thailand
@@ -1592,18 +1617,6 @@ LOCATION:Busan\, Korea South
 URL:https://www.eventseye.com/fairs/f-kormarine-6727-1.html
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:SEYCHELLES MARITIME WEEK — Victoria\, Seychelles
-DTSTART;VALUE=DATE:20280926
-DTEND;VALUE=DATE:20280929
-UID:f-seychelles-maritime-week-31638-1@eventseye.impio-vault
-DESCRIPTION:Seychelles Maritime Week is the largest maritime transport even
- t in the Indian Ocean region taking place this year in Seychelles\\nVenue:
-  Savoy Seychelles Resort & Spa\\nFrequency: every 4 years\\nSource: https:
- //www.eventseye.com/fairs/f-seychelles-maritime-week-31638-1.html
-LOCATION:Victoria\, Seychelles
-URL:https://www.eventseye.com/fairs/f-seychelles-maritime-week-31638-1.html
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:NT EXPO — São Paulo\, Brazil
 DTSTART;VALUE=DATE:20271019
 DTEND;VALUE=DATE:20271022
@@ -1793,6 +1806,19 @@ DESCRIPTION:PIMEC (Pakistan International Maritime Expo and Conference) pro
 LOCATION:Karachi\, Pakistan
 URL:https://www.eventseye.com/fairs/f-pimec-pakistan-international-maritime
  -expo-conference-32442-1.html
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:SUPER-CAPACITOR CHINA — Shenzhen\, China
+DTSTART;VALUE=DATE:20271115
+DTEND;VALUE=DATE:20271118
+UID:f-super-capacitor-china-18771-1@eventseye.impio-vault
+DESCRIPTION:China (Shanghai) International Super-Capacitor Industry Fair. S
+ upercapacitors are booming in new energy buses\, rail transportation\, pow
+ er grid equipment\, port heavy machinery\, etc.\\nVenue: Shenzhen World Ex
+ hibition & Convention Center\\nFrequency: once a year\\nSource: https://ww
+ w.eventseye.com/fairs/f-super-capacitor-china-18771-1.html
+LOCATION:Shenzhen\, China
+URL:https://www.eventseye.com/fairs/f-super-capacitor-china-18771-1.html
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:METSTRADE — Amsterdam\, Netherlands
